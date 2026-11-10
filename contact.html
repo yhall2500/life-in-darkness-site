@@ -40,7 +40,7 @@
           <span class="nav-drop-label">Three Doors · Five Programs</span>
           <a href="programs.html">All Programs<small>The full portfolio</small></a>
           <a href="respond.html">Those Who Respond<small>Sovereign Shield™ · Sovereign Station™</small></a>
-          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Ages 12–17</small></a>
+          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Youth</small></a>
           <a href="hold-the-line.html">Those Who Hold the Line<small>Mission-Ready Civilian™ · Sacred Deposits™</small></a>
           <span class="nav-drop-attr">Curriculum licensed from EQGenix Inc.</span>
         </div>
@@ -73,12 +73,10 @@
     <p>Whether you need support, want to partner with us, or simply have a question — we'd love to hear from you.</p>
   </section>
 
-  <!-- CRISIS BANNER -->
   <div class="crisis-banner">
     <p>In crisis right now? Call or text <a href="tel:988">988</a> — available 24/7.</p>
   </div>
 
-  <!-- CONTACT SECTION -->
   <section class="section section-warm">
     <div class="container">
       <div class="contact-grid">
@@ -125,11 +123,12 @@
               <select id="inquiry" name="inquiry" required style="width:100%;padding:.75rem 1rem;font-family:'DM Sans',sans-serif;font-size:.9rem;border:1px solid rgba(42,37,32,.12);border-radius:4px;background:var(--white);color:var(--text-dark);">
                 <option value="">Select your inquiry type</option>
                 <option value="agency">Agency / Department Leader (first responder formation)</option>
-                <option value="youth">Parent / Guardian (youth founding cohort pre-registration)</option>
+                <option value="youth">Parent / Guardian (youth program interest)</option>
                 <option value="participant">Individual / Family (formation pathways)</option>
                 <option value="funder">Foundation / Funder / Institutional Inquiry</option>
                 <option value="faith">Faith Community / Church Partnership</option>
                 <option value="volunteer">Volunteer / Serve</option>
+                <option value="media">Media / Press</option>
                 <option value="general">General Inquiry</option>
               </select>
             </div>
@@ -148,7 +147,6 @@
     </div>
   </section>
 
-  <!-- CRISIS RESOURCES -->
   <section class="section section-dark">
     <div class="container" style="text-align: center;">
       <div class="section-label">Crisis Resources</div>
@@ -168,14 +166,14 @@
           <p>Call <strong><a href="tel:1-800-662-4357" style="color:var(--lid-green);">1-800-662-4357</a></strong><br>Free referrals and information, 24/7.</p>
         </div>
         <div class="pillar-card">
-          <h3>Riverside County Crisis Line</h3>
-          <p>Call <strong><a href="tel:951-686-7450" style="color:var(--lid-green);">951-686-7450</a></strong><br>Local crisis support for Riverside County.</p>
+          <h3>Riverside County HELPline</h3>
+          <p>Call <strong><a href="tel:+19516864357" style="color:var(--lid-green);">951-686-HELP (4357)</a></strong><br>Riverside University Health System crisis line, 24/7.</p>
         </div>
       </div>
+      <p style="font-size:.85rem;line-height:1.7;color:var(--text-dark);max-width:640px;margin:2rem auto 0;text-align:center;">Life in Darkness provides nonprofit programs and resources. It does not provide emergency response or clinical treatment. If you or someone else is in immediate danger, call 911.</p>
     </div>
   </section>
 
-  <!-- EQGENIX BRIDGE -->
   <section class="eqgenix-bridge">
     <div class="bridge-inner">
       <div>
@@ -187,7 +185,6 @@
     </div>
   </section>
 
-  <!-- NEWSLETTER -->
   <section class="newsletter">
     <h3>Stay Connected to the Light</h3>
     <p>Field notes, program updates, and community stories, delivered with care.</p>
@@ -208,7 +205,7 @@
         <div class="nav-logo-icon" style="width: 24px; height: 36px;"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
         <div class="nav-logo-text" style="font-size: 1.1rem;">Life in <span>Darkness</span></div>
       </div>
-      <p>A 501(c)(3) nonprofit delivering emotional and cognitive capacity programs to the communities that need them most. Core frameworks licensed from EQGenix Inc.</p>
+      <p>A 501(c)(3) nonprofit expanding access to emotional and cognitive capacity programs for the communities that need them most. Core frameworks licensed from EQGenix Inc.</p>
     </div>
     <div class="footer-col">
       <h4>Who We Build</h4>
@@ -232,6 +229,7 @@
       <h4>Connect</h4>
       <a href="help.html">Get Help Now</a>
       <a href="about.html">Our Story</a>
+      <a href="news.html">News &amp; Media</a>
       <a href="accountability.html">Accountability</a>
       <a href="contact.html">Contact Us</a>
       <a href="privacy.html">Privacy Policy</a>
@@ -247,5 +245,6 @@
 
 <script src="assets/js/site-config.js"></script>
 <script src="assets/js/main.js"></script>
+<script>(function(){var q=new URLSearchParams(location.search).get('inquiry');var s=document.getElementById('inquiry');if(q&&s&&s.querySelector('option[value="'+q+'"]'))s.value=q;})();</script>
 </body>
 </html>

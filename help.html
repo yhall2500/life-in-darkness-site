@@ -45,7 +45,7 @@
           <span class="nav-drop-label">Three Doors · Five Programs</span>
           <a href="programs.html">All Programs<small>The full portfolio</small></a>
           <a href="respond.html">Those Who Respond<small>Sovereign Shield™ · Sovereign Station™</small></a>
-          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Ages 12–17</small></a>
+          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Youth</small></a>
           <a href="hold-the-line.html">Those Who Hold the Line<small>Mission-Ready Civilian™ · Sacred Deposits™</small></a>
           <span class="nav-drop-attr">Curriculum licensed from EQGenix Inc.</span>
         </div>
@@ -78,33 +78,46 @@
     <p>Select your door. Tell us who you are. A real person will follow up. If you are in crisis right now, the helplines below are available 24/7.</p>
   </section>
 
+  <section class="section" style="padding-top:clamp(2.5rem,6vw,4rem);padding-bottom:clamp(2.5rem,6vw,4rem);">
+    <div class="container" style="max-width:1000px;text-align:center;">
+      <div class="section-label" style="color:var(--lid-green);">Our Focus Areas</div>
+      <h2 class="section-title" style="font-size:clamp(1.6rem,3.5vw,2.2rem);">Five Areas of Focus.</h2>
+      <div class="focus-grid" style="display:grid;gap:0;border-top:1px solid rgba(58,84,56,.15);border-left:1px solid rgba(58,84,56,.15);margin-top:2rem;">
+        <div style="background:var(--white);padding:1.25rem 1rem;display:flex;flex-direction:column;align-items:center;gap:.4rem;"><span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;font-weight:300;color:var(--lid-green);line-height:1;">01</span><span style="font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dark);line-height:1.4;">Suicide Prevention &amp; Awareness</span></div>
+        <div style="background:var(--white);padding:1.25rem 1rem;display:flex;flex-direction:column;align-items:center;gap:.4rem;"><span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;font-weight:300;color:var(--lid-green);line-height:1;">02</span><span style="font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dark);line-height:1.4;">Grief &amp; Trauma Recovery</span></div>
+        <div style="background:var(--white);padding:1.25rem 1rem;display:flex;flex-direction:column;align-items:center;gap:.4rem;"><span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;font-weight:300;color:var(--lid-green);line-height:1;">03</span><span style="font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dark);line-height:1.4;">Youth Resiliency</span></div>
+        <div style="background:var(--white);padding:1.25rem 1rem;display:flex;flex-direction:column;align-items:center;gap:.4rem;"><span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;font-weight:300;color:var(--lid-green);line-height:1;">04</span><span style="font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dark);line-height:1.4;">Family Healing</span></div>
+        <div style="background:var(--white);padding:1.25rem 1rem;display:flex;flex-direction:column;align-items:center;gap:.4rem;"><span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;font-weight:300;color:var(--lid-green);line-height:1;">05</span><span style="font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dark);line-height:1.4;">Addiction Support</span></div>
+      </div>
+      <p style="font-size:.9rem;line-height:1.7;color:var(--text-mid);max-width:680px;margin:1.75rem auto 0;">Life in Darkness works in these areas through education, awareness, resources, advocacy, and program development. It does not provide emergency crisis intervention, licensed clinical treatment, or addiction rehabilitation. For immediate support, call or text <a href="tel:988" style="color:var(--lid-green);font-weight:600;">988</a>.</p>
+    </div>
+  </section>
+
   <section class="section section-warm">
     <div class="container" style="max-width:720px;">
       <div class="section-label" style="text-align:center;">Formation Pathways</div>
       <h2 class="section-title" style="text-align:center;">How Can We Help?</h2>
       <p style="text-align:center;color:var(--text-mid);margin-bottom:2.5rem;">Select your door. Tell us who you are. A real person will follow up.</p>
 
-      <!-- DOOR SELECTOR -->
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(42,37,32,.1);border:1px solid rgba(42,37,32,.08);border-radius:4px;overflow:hidden;margin-bottom:2.5rem;">
         <button onclick="showDoor(1)" id="door-btn-1" style="padding:1.25rem .75rem;background:var(--lid-green);color:var(--white);border:none;cursor:pointer;text-align:center;transition:all .3s;font-family:'DM Sans',sans-serif;">
           <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;font-style:italic;line-height:1;">01</div>
-          <div style="font-size:.65rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-top:.5rem;">First Responder</div>
+          <div style="font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:.5rem;">First Responder</div>
         </button>
         <button onclick="showDoor(2)" id="door-btn-2" style="padding:1.25rem .75rem;background:var(--white);color:var(--text-dark);border:none;cursor:pointer;text-align:center;transition:all .3s;font-family:'DM Sans',sans-serif;">
           <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;font-style:italic;line-height:1;">02</div>
-          <div style="font-size:.65rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-top:.5rem;">Parent / Youth</div>
+          <div style="font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:.5rem;">Parent / Youth</div>
         </button>
         <button onclick="showDoor(3)" id="door-btn-3" style="padding:1.25rem .75rem;background:var(--white);color:var(--text-dark);border:none;cursor:pointer;text-align:center;transition:all .3s;font-family:'DM Sans',sans-serif;">
           <div style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;font-style:italic;line-height:1;">03</div>
-          <div style="font-size:.65rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-top:.5rem;">Family / Veteran</div>
+          <div style="font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:.5rem;">Family / Veteran</div>
         </button>
       </div>
 
-      <!-- DOOR 1: AGENCY -->
       <div id="door-1" class="door-panel" style="display:block;">
         <div style="border-left:3px solid var(--lid-green);padding-left:1.25rem;margin-bottom:1.5rem;">
           <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;margin:0 0 .5rem;">Those Who Respond</h3>
-          <p style="font-size:.85rem;color:var(--text-mid);line-height:1.6;margin:0;">Sovereign Shield™ and Sovereign Station™ formation for your department. Dual-badge architecture for Canyon Lake's founding public safety agencies.</p>
+          <p style="font-size:.85rem;color:var(--text-mid);line-height:1.6;margin:0;">Sovereign Shield™ and Sovereign Station™ formation for your department. Developed and delivered by EQGenix; underwritten by Life in Darkness for the Canyon Lake Police Department and Canyon Lake Fire Department.</p>
           <p style="font-size:.8rem;margin:.5rem 0 0;"><a href="sovereign-shield.html" style="color:var(--lid-green);">Sovereign Shield™</a> · <a href="sovereign-station.html" style="color:var(--lid-green);">Sovereign Station™</a></p>
         </div>
         <form name="agency-inquiry" method="POST" data-netlify="true" action="/thank-you.html" netlify-honeypot="bot-field">
@@ -127,11 +140,10 @@
         <p style="font-size:.78rem;color:var(--text-dark, #3a382f);opacity:.85;line-height:1.6;margin-top:.85rem;">This form is not monitored for emergencies. A team member will respond within two business days.</p></form>
       </div>
 
-      <!-- DOOR 2: YOUTH -->
       <div id="door-2" class="door-panel" style="display:none;">
         <div style="border-left:3px solid var(--lid-green);padding-left:1.25rem;margin-bottom:1.5rem;">
           <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;margin:0 0 .5rem;">Those Who Are Rising</h3>
-          <p style="font-size:.85rem;color:var(--text-mid);line-height:1.6;margin:0;">Grit to Genius™ founding cohort at Canyon Lake — ages 12–17, three age bands, twelve seats per band. Fall 2026.</p>
+          <p style="font-size:.85rem;color:var(--text-mid);line-height:1.6;margin:0;">Grit to Genius™ youth formation. Upcoming youth cohort dates and enrollment details will be announced when confirmed. Registering interest does not reserve a seat or guarantee admission.</p>
           <p style="font-size:.8rem;margin:.5rem 0 0;"><a href="grit-to-genius.html" style="color:var(--lid-green);">Explore Grit to Genius™ →</a></p>
         </div>
         <form name="youth-preregistration" method="POST" data-netlify="true" action="/thank-you.html" netlify-honeypot="bot-field">
@@ -139,26 +151,16 @@
           <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;">
             <input type="text" name="parent-name" placeholder="Parent / Guardian name" required class="form-input" aria-label="Parent / Guardian name">
-            <input type="text" name="youth-name" placeholder="Youth's first name" required class="form-input" aria-label="Youth's first name">
-          </div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.75rem;">
             <input type="email" name="email" placeholder="Parent / Guardian email" required class="form-input" aria-label="Parent / Guardian email">
-            <select name="age-band" required class="form-input" aria-label="Age band">
-              <option value="">Age band</option>
-              <option value="12-13">12–13</option>
-              <option value="14-15">14–15</option>
-              <option value="16-17">16–17</option>
-            </select>
           </div>
           <div style="display:flex;align-items:flex-start;gap:.5rem;margin-top:.75rem;">
             <input type="checkbox" name="consent" id="consent-2" required style="margin-top:4px;width:auto;">
               <label for="consent-2" style="font-size:.75rem;color:var(--text-mid);">I consent to Life in Darkness collecting this information. <a href="privacy.html" style="color:var(--lid-green);">Privacy Policy</a></label>
           </div>
-          <button type="submit" class="btn-primary" style="margin-top:1rem;width:100%;">Pre-Register</button>
+          <button type="submit" class="btn-primary" style="margin-top:1rem;width:100%;">Register Interest</button>
         <p style="font-size:.78rem;color:var(--text-dark, #3a382f);opacity:.85;line-height:1.6;margin-top:.85rem;">This form is not monitored for emergencies. A team member will respond within two business days.</p></form>
       </div>
 
-      <!-- DOOR 3: FAMILY / SURVIVOR / VETERAN -->
       <div id="door-3" class="door-panel" style="display:none;">
         <div style="border-left:3px solid var(--lid-green);padding-left:1.25rem;margin-bottom:1.5rem;">
           <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;margin:0 0 .5rem;">Those Who Hold the Line</h3>
@@ -256,7 +258,7 @@
         <div class="nav-logo-icon" style="width: 24px; height: 36px;"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
         <div class="nav-logo-text" style="font-size: 1.1rem;">Life in <span>Darkness</span></div>
       </div>
-      <p>A 501(c)(3) nonprofit delivering emotional and cognitive capacity programs to the communities that need them most. Core frameworks licensed from EQGenix Inc.</p>
+      <p>A 501(c)(3) nonprofit expanding access to emotional and cognitive capacity programs for the communities that need them most. Core frameworks licensed from EQGenix Inc.</p>
     </div>
     <div class="footer-col">
       <h4>Who We Build</h4>
@@ -280,6 +282,7 @@
       <h4>Connect</h4>
       <a href="help.html">Get Help Now</a>
       <a href="about.html">Our Story</a>
+      <a href="news.html">News &amp; Media</a>
       <a href="accountability.html">Accountability</a>
       <a href="contact.html">Contact Us</a>
       <a href="privacy.html">Privacy Policy</a>

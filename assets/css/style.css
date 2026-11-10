@@ -1494,3 +1494,28 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
   outline: 2px solid var(--warm-gold, #c8a45e);
   outline-offset: 2px;
 }
+
+/* ─── RESPONSIVE AUDIT FIXES (Nov 2026) ─── */
+.methodology { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+.methodology > * { min-width: 0; }
+@media (max-width: 1024px) { .methodology { grid-template-columns: minmax(0,1fr); gap: 2.5rem; } }
+@media (max-width: 480px) {
+  .methodology-visual { padding: 2rem 0; }
+  .method-orbit { width: 240px; height: 240px; }
+  .method-node { width: 68px; height: 68px; font-size: .58rem; }
+  .method-node:nth-child(3) { right: -12px; }
+  .method-node:nth-child(5) { left: -12px; }
+}
+.mobile-toggle { min-width: 44px; min-height: 44px; padding: 10px; align-items: center; justify-content: center; }
+
+.btn-primary, .btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+.newsletter-form button { min-height: 44px; }
+@media (max-width: 480px) { .method-node { width: 74px; height: 74px; font-size: 11px; } }
+
+@media (max-width: 480px) { .method-center-sub { font-size: 11px; } }
+
+.three-doors-grid .pillar-icon { margin-left: auto; margin-right: auto; }
+
+.focus-grid { grid-template-columns: repeat(5, minmax(0,1fr)); }
+.focus-grid > div { border-right: 1px solid rgba(58,84,56,.15); border-bottom: 1px solid rgba(58,84,56,.15); }
+@media (max-width: 900px) { .focus-grid { grid-template-columns: minmax(0,1fr); } }

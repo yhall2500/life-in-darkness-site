@@ -94,25 +94,15 @@
 
 [[redirects]]
   from = "/partners"
-  to = "/give.html"
+  to = "/partner.html"
   status = 301
   force = true
 
 [[redirects]]
   from = "/partners.html"
-  to = "/give.html"
+  to = "/partner.html"
   status = 301
   force = true
-
-[[redirects]]
-  from = "/resources"
-  to = "/index.html"
-  status = 301
-
-[[redirects]]
-  from = "/resources.html"
-  to = "/index.html"
-  status = 301
 
 [[redirects]]
   from = "/faith"
