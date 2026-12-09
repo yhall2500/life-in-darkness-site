@@ -371,3 +371,5 @@
 .lid-green .lid-funder-list .ed-program-row{color:var(--cream)}
 .lid-feature[id]{scroll-margin-top:110px}
 @media(max-width:768px){.lid-metric-band .container{gap:.4rem}.lid-metric-band .container>div{padding:.4rem .25rem}.lid-metric-band strong{font-size:clamp(1.25rem,5vw,2rem)}.lid-metric-band span{font-size:.69rem}.lid-hero-photo{background-image:linear-gradient(90deg,#1a2e1af2,#1a2e1ab5),var(--lid-hero-image)}}
+
+.lid-story-art{background:var(--lid-green-tint);border-bottom:3px solid var(--warm-gold);overflow:hidden}.lid-story-art svg{width:100%;height:auto;display:block}.lid-wheel-layout>.lid-story{grid-template-columns:1fr;gap:1.25rem}.lid-wheel-layout>.lid-story img{height:200px;max-width:100%}#partner-inquiry{scroll-margin-top:110px}
