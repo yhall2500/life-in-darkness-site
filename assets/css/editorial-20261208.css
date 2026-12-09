@@ -352,3 +352,22 @@
 .lid-legacy-hero img{width:100%;max-height:320px;min-height:220px;object-fit:cover;border:1px solid #c8a45e77}
 @media(max-width:768px){.lid-story,.lid-wheel-layout,.lid-funder-list{grid-template-columns:1fr;gap:1.25rem}.lid-story img{height:235px}.lid-route{grid-template-columns:1fr;gap:.8rem}.lid-route:before{top:20px;bottom:20px;left:31px;right:auto;width:2px;height:auto}.lid-route-item{display:grid;grid-template-columns:64px minmax(0,1fr);text-align:left;align-items:start;padding:0;column-gap:1rem}.lid-route-icon{grid-row:1/span 3;margin:0}.lid-route-item h3,.lid-route-item p,.lid-route-link{grid-column:2}.lid-route-item p{max-width:none}.lid-support{align-items:flex-start;flex-direction:column}.lid-timeline{grid-template-columns:1fr;gap:0;margin-left:.3rem}.lid-time-step{border-top:0;border-left:2px solid var(--warm-gold);padding:0 0 1.3rem 1.15rem}.lid-time-step:before{position:absolute;left:-8px;top:7px;margin:0}.lid-time-step h3{font-size:1.85rem}.lid-delivery,.lid-impact-flow{grid-template-columns:1fr}.lid-impact-step:not(:last-child):after{display:none}.lid-hero-photo{background:linear-gradient(90deg,#1a2e1af2,#1a2e1a95),var(--lid-hero-image) center/cover no-repeat}.lid-hero-minimal{background:linear-gradient(180deg,#1a2e1a 0 98px,#faf8f4 98px)}.lid-hero-minimal .ed-hero-inner{padding-top:1.5rem}.lid-hero-art{min-height:220px;aspect-ratio:auto;padding:1rem}.lid-circle-visual{max-width:330px}.lid-skill-list{grid-template-columns:1fr}.lid-legacy-hero img{height:225px;min-height:0}}
 @media(prefers-reduced-motion:reduce){.lid-route-icon{transition:none}}
+
+.lid-metric-band{background:var(--lid-green-tint);border-bottom:1px solid var(--ed-line);padding:1.1rem clamp(1.25rem,4vw,3rem)}
+.lid-metric-band .container{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.lid-metric-band .container>div{padding:.5rem 1rem;border-right:1px solid var(--ed-line)}
+.lid-metric-band .container>div:last-child{border-right:0}
+.lid-metric-band strong{display:block;font:500 clamp(1.6rem,3.8vw,3.1rem)/1 'Cormorant Garamond',serif;color:var(--deep);margin-bottom:.35rem;overflow-wrap:anywhere}
+.lid-metric-band span{display:block;font-size:.75rem;color:var(--text-dark);line-height:1.4}
+.lid-hero-photo{background-image:linear-gradient(90deg,#1a2e1a 0%,#1a2e1aee 40%,#1a2e1a60 74%,#1a2e1a22 100%),var(--lid-hero-image)}
+.lid-hero-photo .ed-hero-inner>div:first-child{max-width:650px}
+.lid-story img{border-radius:0 0 25% 0}
+.lid-hero-minimal .ed-visual.ed-visual-photo{background-image:linear-gradient(180deg,rgba(26,46,26,.06),rgba(26,46,26,.88)),url('../images/those-who-are-rising.png');background-position:center;background-size:cover}
+.lid-hero-minimal .ed-visual.ed-visual-care{background-image:linear-gradient(180deg,rgba(26,46,26,.06),rgba(26,46,26,.88)),url('../images/hold-the-line.png')}
+.lid-hero-minimal .ed-visual-photo{justify-content:flex-end}
+.lid-hero-art svg{overflow:visible}
+.lid-circle-visual svg text{font-family:'Cormorant Garamond',serif}
+.lid-feature .lid-faq summary:focus-visible{outline:2px solid var(--lid-green);outline-offset:3px}
+.lid-green .lid-funder-list .ed-program-row{color:var(--cream)}
+.lid-feature[id]{scroll-margin-top:110px}
+@media(max-width:768px){.lid-metric-band .container{gap:.4rem}.lid-metric-band .container>div{padding:.4rem .25rem}.lid-metric-band strong{font-size:clamp(1.25rem,5vw,2rem)}.lid-metric-band span{font-size:.69rem}.lid-hero-photo{background-image:linear-gradient(90deg,#1a2e1af2,#1a2e1ab5),var(--lid-hero-image)}}
