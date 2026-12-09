@@ -90,3 +90,76 @@
 @media(max-width:768px){.ed-hero-inner{grid-template-columns:1fr}.ed-hero{padding-top:7.75rem}.ed-hero h1,.ed-home .ed-hero h1{max-width:none;font-size:clamp(2.7rem,10vw,4rem)}.ed-visual,.ed-home .ed-visual{min-height:210px;aspect-ratio:auto}.ed-visual strong{font-size:2.5rem}.ed-band-inner{padding:0 1.25rem;grid-template-columns:repeat(3,minmax(0,1fr))}.ed-fact{padding:.85rem .6rem}.ed-fact span{font-size:.61rem;letter-spacing:.07em}.ed-fact strong{font-size:1.15rem}.formation-editorial .ed-narrative .container{grid-template-columns:1fr;gap:.1rem}.formation-editorial .ed-narrative .section-label,.formation-editorial .ed-narrative .section-title,.formation-editorial .ed-narrative .container>p{grid-column:auto;grid-row:auto}.formation-editorial .ed-narrative .section-title{max-width:none}.formation-editorial .ed-narrative .container>p{padding:0;border:0}.formation-editorial .ed-cards .pillars-grid{grid-template-columns:1fr}.formation-editorial .ed-cards .pillar-card{min-height:auto;grid-template-columns:2.5rem minmax(0,1fr)}.formation-editorial .ed-cards .pillar-card:before{font-size:1.8rem}.ed-home .ed-home-doors .pillar-card{max-width:none}.page-hero{padding-top:7.75rem}.page-hero h1{font-size:clamp(2.6rem,9vw,3.8rem)}}
 @media(max-width:420px){.ed-actions a{width:100%}.ed-fact strong{font-size:1.05rem}.ed-fact span{font-size:.59rem}.ed-visual{padding:1.15rem}.formation-editorial .ed-cards .pillar-card{gap:.3rem .6rem}}
 @media(prefers-reduced-motion:reduce){.pillar-card{transition:none}.ed-home .ed-hero *{animation:none!important}}
+
+/* Homepage composition: purposeful imagery, focus rows and visitor-led navigation. */
+.ed-home-hero{background:linear-gradient(115deg,#1a2e1a 5%,#223322 65%,#3a5438);padding-bottom:clamp(2.75rem,5vw,4.5rem)}
+.ed-home .ed-hero h1{font-size:clamp(3.1rem,5.8vw,5.6rem);max-width:14ch}
+.ed-hero-note{font-size:.78rem;color:#c8d4c7;margin-top:1.4rem;line-height:1.5}
+.ed-home-mosaic{position:relative;display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:1fr 1fr;gap:.65rem;min-height:390px;aspect-ratio:1.05;border:1px solid #c8a45e66;padding:.65rem;isolation:isolate}
+.ed-mosaic-main,.ed-mosaic-small{background-color:#3a5438;background-size:cover;background-position:center;min-width:0}
+.ed-mosaic-main{grid-row:1/span 2;background-image:linear-gradient(0deg,#1a2e1a40,transparent 45%),url('../images/those-who-are-rising.png')}
+.ed-mosaic-respond{background-image:url('../images/those-who-respond.png')}
+.ed-mosaic-family{background-image:url('../images/hold-the-line.png')}
+.ed-mosaic-caption{position:absolute;bottom:1.3rem;left:1.3rem;background:#1a2e1aee;color:#faf8f4;padding:.9rem 1.1rem;border-left:2px solid #c8a45e;font:400 clamp(1.55rem,2.5vw,2.35rem)/1 'Cormorant Garamond',serif}
+.ed-mosaic-caption em{color:var(--light-gold)}
+.ed-quick{background:#faf8f4;border-bottom:1px solid var(--ed-line)}
+.ed-quick-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0 1.25rem}
+.ed-quick a{display:flex;align-items:center;justify-content:space-between;gap:.5rem;text-decoration:none;color:var(--deep);font-weight:600;font-size:.88rem;line-height:1.4;padding:1.1rem clamp(.65rem,1.7vw,1.4rem);border-right:1px solid var(--ed-line)}
+.ed-quick a:first-child{border-left:1px solid var(--ed-line)}
+.ed-quick a:hover{background:#dce8db}
+.ed-quick a span,.ed-arrow{color:var(--lid-green);font-size:1.25rem}
+.ed-focus-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.8rem,5vw,5rem);align-items:start}
+.ed-focus-layout p{font-size:1rem;line-height:1.75;color:var(--text-mid);margin:.6rem 0 1.1rem;max-width:540px}
+.ed-focus-layout .section-title{font-size:clamp(2.6rem,4.6vw,4.1rem)}
+.ed-focus-layout .section-title em,.ed-section-head h2 em{color:var(--lid-green);font-weight:400}
+.ed-focus-list{border-top:1px solid var(--ed-line)}
+.ed-focus-row{display:grid;grid-template-columns:2.1rem minmax(0,1fr) 1.5rem;gap:.7rem;align-items:center;padding:1rem .2rem;border-bottom:1px solid var(--ed-line);text-decoration:none;color:var(--text-dark)}
+.ed-focus-row:hover{background:#faf8f4}
+.ed-num{font:400 1.65rem/1 'Cormorant Garamond',serif;color:var(--lid-green)}
+.ed-focus-row h3{font:600 1.55rem/1.15 'Cormorant Garamond',serif;margin:0 0 .25rem}
+.ed-focus-row p{font-size:.88rem;line-height:1.5;margin:0;color:var(--text-mid)}
+.ed-section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.65fr);gap:clamp(1rem,4vw,3.5rem);align-items:end;margin-bottom:1.7rem;text-align:left}
+.ed-section-head h2{margin:0;font-size:clamp(2.5rem,4.2vw,3.8rem)}
+.ed-section-head p{margin:0;font-size:.98rem;color:var(--text-mid);line-height:1.65}
+.ed-home .ed-door-content .ed-door-programs{font-size:.78rem;color:var(--lid-green);font-weight:600;line-height:1.55;border-top:1px solid var(--ed-line);padding-top:.75rem;margin-top:.45rem}
+.ed-section-foot{margin-top:1.5rem}
+.ed-path-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--ed-line);border:1px solid var(--ed-line)}
+.ed-path-item{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(1.2rem,2.5vw,2rem);min-height:190px;background:#faf8f4;color:var(--deep);text-decoration:none;gap:.45rem;position:relative}
+.ed-path-item:hover{background:#dce8db}
+.ed-path-item h3{font:600 1.8rem/1.12 'Cormorant Garamond',serif;margin:.25rem 0}
+.ed-path-item p{font-size:.91rem;line-height:1.55;color:var(--text-mid);max-width:90%;margin-bottom:1rem}
+.ed-path-item .ed-arrow{position:absolute;right:1.1rem;bottom:.8rem}
+.ed-path-invite{background:var(--deep);color:var(--cream)}
+.ed-path-invite:hover{background:var(--lid-green)}
+.ed-path-invite p,.ed-path-invite .ed-arrow{color:#dce8db}
+.ed-path-invite .section-label{color:var(--light-gold)}
+.ed-institution{background:var(--deep);color:var(--cream)}
+.ed-institution-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.75rem,4vw,4rem)}
+.ed-institution h2{color:var(--cream);font-size:clamp(2.3rem,3.7vw,3.4rem)}
+.ed-institution p{color:#dce8db;line-height:1.75;margin-bottom:1.4rem;max-width:550px}
+.ed-institution-side{border-left:1px solid #c8a45e66;padding-left:clamp(1.5rem,4vw,4rem)}
+.ed-records{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ed-line);border-left:1px solid var(--ed-line)}
+.ed-records div{padding:1.2rem .9rem;border-bottom:1px solid var(--ed-line);border-right:1px solid var(--ed-line);min-width:0}
+.ed-records span{display:block;color:var(--lid-green);font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.45rem}
+.ed-records strong{font:500 clamp(1.1rem,2.15vw,1.65rem)/1.15 'Cormorant Garamond',serif;overflow-wrap:anywhere}
+.ed-scope{background:var(--warm-white);padding:1.2rem 1.5rem;text-align:center;color:var(--text-dark);font-size:.87rem;line-height:1.65}
+.ed-scope a{color:var(--lid-green);font-weight:600}
+.ed-directory{background:var(--cream)}
+.ed-directory .ed-path-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ed-directory .ed-path-item{background:var(--white);min-height:170px}
+.ed-directory .ed-path-item:hover{background:#dce8db}
+.ed-directory .ed-path-item .ed-kicker{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--lid-green)}
+.ed-directory .ed-path-item h3{font-size:1.6rem}
+.ed-directory .ed-path-item p{max-width:100%}
+.ed-directory .ed-path-item .ed-arrow{bottom:.55rem}
+#formation-pathways,#focus,#programs,#new-pathways{scroll-margin-top:110px}
+.nav-links>li>a.ed-nav-support{background:var(--warm-gold);color:var(--deep)!important;padding:.65rem .95rem;font-weight:600;border:1px solid var(--warm-gold);border-radius:2px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links>li>a.ed-nav-support:hover{background:var(--light-gold)}
+.nav-links>li>a.ed-nav-support::after{display:none}
+.nav-links .nav-drop-menu.ed-menu-wide{max-height:70vh;overflow-y:auto}
+.nav-links .nav-drop-menu.ed-menu-wide .nav-drop-col{min-width:235px;padding:1.1rem 1.4rem}
+@media(min-width:1141px){.nav-links{gap:clamp(.85rem,1.6vw,1.65rem)}.nav-links a{font-size:.8rem}.nav-links .nav-drop-menu.ed-menu-wide{left:0;transform:none;animation:none;opacity:1}.nav-links .nav-drop-menu.ed-menu-wide:hover{display:flex}.nav-drop:focus-within .nav-drop-menu.ed-menu-wide{display:flex}}
+@media(max-width:1140px){.nav-links.mobile-open .nav-drop-menu{position:static;transform:none;opacity:1;animation:none;max-height:none!important;overflow:visible!important;white-space:normal;box-shadow:none;border:0;border-left:1px solid #c8a45e66;background:transparent;flex-direction:column;margin:0 0 .75rem;padding:0 .5rem;backdrop-filter:none}.nav-links .nav-drop-menu.ed-menu-wide .nav-drop-col{min-width:0;padding:.6rem .5rem}.nav-links .nav-drop-col+.nav-drop-col{border:0}.nav-links>li>a.ed-nav-support{margin:.65rem 0;color:var(--deep)!important;justify-content:center}}
+@media(max-width:900px){.ed-home-mosaic{min-height:300px}.ed-path-grid,.ed-directory .ed-path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:768px){.ed-home .ed-hero h1{font-size:clamp(3rem,10vw,4.5rem);max-width:none}.ed-home-mosaic{min-height:230px;aspect-ratio:1.55}.ed-mosaic-caption{font-size:1.6rem}.ed-quick-inner{grid-template-columns:1fr 1fr}.ed-quick a{border-bottom:1px solid var(--ed-line);font-size:.83rem}.ed-quick a:nth-child(3){border-left:1px solid var(--ed-line)}.ed-focus-layout,.ed-section-head,.ed-institution-grid{grid-template-columns:1fr;gap:1.3rem}.ed-institution-side{padding-left:0;border-left:0;border-top:1px solid #c8a45e66;padding-top:1.65rem}.ed-focus-layout .section-title,.ed-section-head h2{font-size:clamp(2.4rem,8vw,3.1rem)}.ed-path-item{min-height:180px}.ed-home .ed-home-doors{margin-top:1.4rem}.ed-door-image{height:230px}.ed-home .ed-door-content{padding:1.2rem}.ed-records strong{font-size:1.3rem}}
+@media(max-width:430px){.ed-path-grid,.ed-directory .ed-path-grid{grid-template-columns:1fr}.ed-path-item,.ed-directory .ed-path-item{min-height:0;padding-bottom:2.2rem}.ed-home-mosaic{min-height:205px}.ed-quick-inner{padding:0 .6rem}.ed-quick a{padding:.85rem .6rem}.ed-focus-row{grid-template-columns:1.7rem minmax(0,1fr) 1rem}.ed-focus-row h3{font-size:1.4rem}}
