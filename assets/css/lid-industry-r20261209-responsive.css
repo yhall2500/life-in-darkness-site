@@ -908,7 +908,7 @@ body.lid-theme-shield .section-dark,body.lid-theme-shield .lid-metric-band,body.
 .lid-home-focus{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit}
 .lid-home-focus .pillar-link{margin-top:auto;padding-top:12px}
 .lid-home-focus:hover{border-color:var(--green)}
-.lid-home-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0!important}
+.lid-home-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:0!important;padding-inline:var(--gut)!important}
 .lid-home-pair-col{display:flex;flex-direction:column;gap:20px;padding:clamp(40px,5vw,72px) clamp(0px,3vw,48px) clamp(40px,5vw,72px) 0}
 .lid-home-pair-col+.lid-home-pair-col{border-left:1px solid var(--line);padding-left:clamp(24px,4vw,64px);padding-right:0}
 .lid-home-pair-col h2{margin:0}
@@ -1332,3 +1332,14 @@ button.lid-donate-btn:disabled{opacity:.78;}
  .newsletter-form .nl-consent{flex:0 0 auto;min-height:44px}
 }
 @media (max-width:360px){#mainNav{padding-inline:12px;gap:6px}#mainNav .nav-logo-icon{height:27px}#mainNav .nav-logo-text{font-size:12px}#mainNav .nav-give{padding-inline:7px}}
+
+/* Restore the homepage partnership/funder section gutters at all sizes. */
+.lid-home-pair > .lid-home-pair-col{min-width:0;overflow-wrap:break-word}
+.lid-home-pair .bp-kicker{white-space:normal;max-width:100%;line-height:1.45}
+@media (max-width:860px){
+ .lid-home-pair.bp-wrap{grid-template-columns:minmax(0,1fr);padding-inline:var(--gut)!important}
+ .lid-home-pair > .lid-home-pair-col,.lid-home-pair > .lid-home-pair-col + .lid-home-pair-col{padding:36px 0;gap:16px}
+ .lid-home-pair .bp-actions{max-width:100%;flex-wrap:wrap}
+ .lid-home-pair .bp-button{max-width:100%;white-space:normal;text-align:center}
+}
+@media (max-width:360px){.lid-home-pair > .lid-home-pair-col,.lid-home-pair > .lid-home-pair-col + .lid-home-pair-col{padding-block:28px}}
