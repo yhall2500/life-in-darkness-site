@@ -37,12 +37,12 @@
       <a href="programs.html" aria-haspopup="true" aria-expanded="false">Our Work <span class="nav-caret" aria-hidden="true">▾</span></a>
       <div class="nav-drop-menu">
         <div class="nav-drop-col">
-          <span class="nav-drop-label">Three Doors · Five Programs</span>
+          <span class="nav-drop-label">Three Doors · Formation Pathways</span>
           <a href="programs.html">All Programs<small>The full portfolio</small></a>
           <a href="respond.html">Those Who Respond<small>Sovereign Shield™ · Sovereign Station™</small></a>
-          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Youth</small></a>
+          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Foster Youth · Self-Command</small></a>
           <a href="hold-the-line.html">Those Who Hold the Line<small>Mission-Ready Civilian™ · Sacred Deposits™</small></a>
-          <span class="nav-drop-attr">Curriculum licensed from EQGenix Inc.</span>
+          <span class="nav-drop-attr">Curriculum by EQGenix Inc. · Licensing subject to confirmation</span>
         </div>
       </div>
     </li>
@@ -54,6 +54,7 @@
         <div class="nav-drop-col">
           <a href="resources.html">Resources<small>The utility library</small></a>
           <a href="lounge.html">The Lounge<small>Stay in the work</small></a>
+          <a href="funders.html">For Funders<small>Funding priorities &amp; due diligence</small></a>
           <a href="accountability.html">Accountability<small>Governance &amp; disclosure</small></a>
         </div>
       </div>
@@ -101,7 +102,7 @@
             </div>
           </div>
         <div class="contact-form-wrap">
-          <form name="contact" method="POST" data-netlify="true" action="/thank-you.html" netlify-honeypot="bot-field" class="contact-form">
+          <p style="font-size:.8rem;color:var(--text-mid);line-height:1.6;margin:.75rem 0;">Please do not submit identifying information about children, placement or case records, medical information, or other sensitive personal details through this form.</p><form name="contact" method="POST" data-netlify="true" action="/thank-you.html" netlify-honeypot="bot-field" class="contact-form">
             <input type="hidden" name="form-name" value="contact">
             <p class="hidden" style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
             <div class="form-row">
@@ -125,7 +126,7 @@
                 <option value="agency">Agency / Department Leader (first responder formation)</option>
                 <option value="youth">Parent / Guardian (youth program interest)</option>
                 <option value="participant">Individual / Family (formation pathways)</option>
-                <option value="funder">Foundation / Funder / Institutional Inquiry</option>
+                <option value="foster-agency">Foster Care / Kinship / Child Welfare Agency</option><option value="caregiver">Caregiver Education / Transitional Youth Partner</option><option value="funder">Foundation / Funder / Institutional Inquiry</option>
                 <option value="faith">Faith Community / Church Partnership</option>
                 <option value="volunteer">Volunteer / Serve</option>
                 <option value="media">Media / Press</option>
@@ -180,7 +181,7 @@
         <div class="bridge-logo">EQGenix</div>
       </div>
       <div class="bridge-text">
-        <p>Life in Darkness is a 501(c)(3) nonprofit organization. The curricula and instruments it delivers are the intellectual property of <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a>, licensed to Life in Darkness under an agreement approved by the board. Two organizations. Two missions. Independent governance, openly disclosed.</p>
+        <p>Life in Darkness is a 501(c)(3) nonprofit organization. The curricula and instruments it delivers are the intellectual property of <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a>, with a written license agreement pending approval by disinterested directors. Two organizations. Two missions. Independent governance, openly disclosed.</p>
       </div>
     </div>
   </section>
@@ -205,7 +206,7 @@
         <div class="nav-logo-icon" style="width: 24px; height: 36px;"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
         <div class="nav-logo-text" style="font-size: 1.1rem;">Life in <span>Darkness</span></div>
       </div>
-      <p>A 501(c)(3) nonprofit expanding access to emotional and cognitive capacity programs for the communities that need them most. Core frameworks licensed from EQGenix Inc.</p>
+      <p>A 501(c)(3) nonprofit expanding access to emotional and cognitive capacity programs for the communities that need them most. Core frameworks developed by EQGenix Inc.</p>
     </div>
     <div class="footer-col">
       <h4>Who We Build</h4>
@@ -221,6 +222,7 @@
     <div class="footer-col">
       <h4>Get Involved</h4>
       <a href="partner.html">Partner</a>
+      <a href="funders.html">For Funders</a>
       <a href="serve.html">Serve</a>
       <a href="lounge.html">The Lounge</a>
       <a href="resources.html">Resources</a>
@@ -238,13 +240,13 @@
   <div class="footer-bottom">
     <p>&copy; 2026 Life in Darkness. All rights reserved. EIN: 33-1336378</p>
     <div class="footer-powered">
-      Curriculum licensed from <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a> &middot; Licensing &amp; verification powered by EQGX&trade; &middot; Built, Not Downloaded.&trade;
+      Curriculum developed by <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a> &middot; Built, Not Downloaded.&trade;
     </div>
   </div>
 </footer>
 
 <script src="assets/js/site-config.js"></script>
 <script src="assets/js/main.js"></script>
-<script>(function(){var q=new URLSearchParams(location.search).get('inquiry');var s=document.getElementById('inquiry');if(q&&s&&s.querySelector('option[value="'+q+'"]'))s.value=q;})();</script>
+<script>(function(){var q=new URLSearchParams(location.search).get('inquiry');var s=document.getElementById('inquiry');if(q&&s&&Array.from(s.options).some(function(o){return o.value===q;}))s.value=q;})();</script>
 </body>
 </html>
