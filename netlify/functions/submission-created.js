@@ -47,7 +47,14 @@ exports.handler = async (event) => {
     return { statusCode: 204, body: '' };
   }
 
-  const email = payload.data?.email?.trim();
+  // Validate affirmative consent before sending any confirmation or internal alert.
+  const consentField = payload.form_name === 'newsletter' ? 'privacy-consent' : 'consent';
+  const consent = payload.data?.[consentField];
+  if (consent !== true && !['on', 'true', 'yes', '1'].includes(String(consent).trim().toLowerCase())) {
+    return { statusCode: 204, body: '' };
+  }
+
+  const email = typeof payload.data?.email === 'string' ? payload.data.email.trim() : '';
   if (!email || email.length > 254 || !/^[^\s@,<>;]+@[^\s@,<>;]+\.[^\s@,<>;]+$/.test(email)) {
     return { statusCode: 204, body: '' };
   }
@@ -80,5 +87,22 @@ exports.handler = async (event) => {
   if (!response.ok) {
     throw new Error(`Resend rejected the LID form confirmation (HTTP ${response.status})`);
   }
+  // Notify the organization without putting participant or donor details in email.
+  const notification = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${apiKey}`,
+      'Content-Type': 'application/json',
+      'Idempotency-Key': `lid-internal/${payload.id}`,
+    },
+    signal: AbortSignal.timeout(8000),
+    body: JSON.stringify({
+      from: 'Life in Darkness <hello@updates.lifeindarkness.org>',
+      to: ['contact@lifeindarkness.org'],
+      subject: 'Life in Darkness | New ' + (payload.form_name === 'newsletter' ? 'newsletter subscription' : payload.form_name.replace(/-/g, ' ') + ' submission'),
+      text: 'A new website submission with affirmative consent has been recorded. Sign in to the restricted Netlify Forms dashboard to review it. No submitted personal details are included in this notification.\n\nhttps://app.netlify.com/projects/lid-site/forms',
+    }),
+  });
+  if (!notification.ok) throw new Error('Resend rejected the LID internal notification (HTTP ' + notification.status + ')');
   return { statusCode: 204, body: '' };
 };

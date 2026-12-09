@@ -46,8 +46,8 @@ h1 em,h1 span,h2 em,h2 span,.section-title em{font-style:normal;color:var(--gree
   var(--c) right 0 bottom 5px/11px 1px no-repeat,var(--c) right 5px bottom 0/1px 11px no-repeat}
 
 /* crisis bar + nav */
-.crisis-bar{display:block!important;text-align:center;position:relative!important;inset:auto!important;z-index:1001!important;background:var(--deep)!important;border-bottom:1px solid var(--deep-line)!important;color:var(--cream)!important;font-size:13px!important;letter-spacing:.04em;padding:8px var(--gut)!important}
-.crisis-bar a{color:var(--gold)!important}
+.crisis-bar{display:block!important;text-align:center;position:relative!important;inset:auto!important;z-index:1001!important;background:#fff!important;border-bottom:1px solid #f0d5d2!important;color:#b42318!important;font-size:13px!important;letter-spacing:.04em;padding:8px var(--gut)!important}
+.crisis-bar a{color:#b42318!important;text-decoration:underline;text-underline-offset:3px;font-weight:700!important}
 .nav{position:sticky;top:0;z-index:1000;background:var(--deep);color:var(--cream);display:flex;align-items:center;gap:24px;padding:14px max(var(--gut),calc((100% - var(--wrap))/2 + var(--gut)));border-bottom:1px solid var(--deep-line)}
 .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream);margin-right:auto}
 .nav-logo-icon{width:auto;height:40px;display:flex;align-items:center}
