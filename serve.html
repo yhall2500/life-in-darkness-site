@@ -19,9 +19,7 @@
   <title>Volunteer | Life in Darkness</title>
   <link rel="canonical" href="https://www.lifeindarkness.org/serve">
   <meta property="og:url" content="https://www.lifeindarkness.org/serve">
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <style>
+<style>
 .vol-roles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem}
 .vol-card{background:var(--white);border:1px solid rgba(42,37,32,.08);border-radius:4px;padding:2rem;transition:all .3s}
 .vol-card:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.06)}
@@ -45,160 +43,84 @@
 .vol-stat-label{font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-mid);margin-top:.25rem}
 @media(max-width:768px){.vol-roles{grid-template-columns:1fr}.vol-form .form-row{grid-template-columns:1fr}.vol-stats{grid-template-columns:1fr;gap:1.5rem}}
   </style>
+  <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-condensed-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/lid-industry.css">
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="crisis-bar" style="position:fixed;top:0;left:0;right:0;z-index:1001;display:flex;justify-content:center;align-items:center;gap:6px;padding:6px 24px;background:#EEF3E7;border-bottom:1px solid #DCE3D4;font-size:11px;color:#4A5844;">In crisis? Call or text <a href="tel:988" style="color:#33532E;font-weight:600;">988</a>.</div>
 <nav class="nav" id="mainNav">
   <a href="index.html" class="nav-logo">
-    <div class="nav-logo-icon"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
+    <div class="nav-logo-icon"><img src="assets/images/logo.png" width="259" height="737" alt="Life in Darkness" class="nav-logo-img"></div>
     <div class="nav-logo-text">Life in <span>Darkness</span></div>
   </a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="help.html">Find Your Path</a></li>
-    <li class="nav-drop">
-      <a href="programs.html" aria-haspopup="true" aria-expanded="false">Our Work <span class="nav-caret" aria-hidden="true">▾</span></a>
-      <div class="nav-drop-menu">
-        <div class="nav-drop-col">
-          <span class="nav-drop-label">Three Doors · Formation Pathways</span>
-          <a href="programs.html">All Programs<small>The full portfolio</small></a>
-          <a href="respond.html">Those Who Respond<small>Sovereign Shield™ · Sovereign Station™</small></a>
-          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Foster Youth · Self-Command</small></a>
-          <a href="hold-the-line.html">Those Who Hold the Line<small>Mission-Ready Civilian™ · Sacred Deposits™</small></a>
-          <span class="nav-drop-attr">Curriculum by EQGenix Inc. · Licensing subject to confirmation</span>
-        </div>
-      </div>
-    </li>
-    <li><a href="partner.html" class="active">Partner</a></li>
-    <li><a href="impact.html">Impact</a></li>
-    <li class="nav-drop">
-      <a href="resources.html" aria-haspopup="true" aria-expanded="false">Learn <span class="nav-caret" aria-hidden="true">▾</span></a>
-      <div class="nav-drop-menu">
-        <div class="nav-drop-col">
-          <a href="resources.html">Resources<small>The utility library</small></a>
-          <a href="lounge.html">The Lounge<small>Stay in the work</small></a>
-          <a href="funders.html">For Funders<small>Funding priorities &amp; due diligence</small></a>
-          <a href="accountability.html">Accountability<small>Governance &amp; disclosure</small></a>
-        </div>
-      </div>
-    </li>
-    <li><a href="about.html">About</a></li>
+  <ul class="nav-links" id="siteNavLinks">
+    <li class="nav-drop"><a href="programs.html" aria-haspopup="true" aria-expanded="false">Programs <span class="nav-caret" aria-hidden="true">▾</span></a><div class="nav-drop-menu ed-menu-wide"><div class="nav-drop-col"><span class="nav-drop-label">By need</span><a href="programs.html">All Programs</a><a href="foster-youth.html">Foster Youth</a><a href="self-command.html">Anger Management</a><a href="vantage.html">Transitional Adulthood</a><a href="caregiver-formation.html">Caregiver Education</a><a href="grit-to-genius.html">Youth Development</a></div><div class="nav-drop-col"><span class="nav-drop-label">Who we serve</span><a href="respond.html">First Responders</a><a href="rising.html">Youth &amp; Young Adults</a><a href="hold-the-line.html">Families &amp; Veterans</a><a href="lost-boys-to-leaders.html">Boys &amp; Young Men</a></div></div></li>
+    <li class="nav-drop"><a href="about.html" aria-haspopup="true" aria-expanded="false">About <span class="nav-caret" aria-hidden="true">▾</span></a><div class="nav-drop-menu"><div class="nav-drop-col"><a href="about.html">Our Story &amp; Mission</a><a href="impact.html">Impact &amp; Evaluation</a><a href="accountability.html">Accountability</a><a href="news.html">News &amp; Media</a></div></div></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="partner.html">Partner</a></li>
+    <li><a href="funders.html">For Funders</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a href="help.html" class="ed-nav-support">Find Your Path</a></li>
   </ul>
-  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-controls="siteNavLinks" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 
-<main id="main">
-  <section class="page-hero">
-    <div class="section-label">Serve</div>
-    <h1>Volunteer With <em>Us</em></h1>
-    <p>Formation is delivered by people. Every role below supports structured programs — with one screening standard across all of them.</p>
+<main id="main" class="bp-page lid-g2g lid-serve lid-news">
+  <section class="bp-hero bp-wrap lid-serve-hero2"><div class="bp-split">
+    <div><span class="bp-kicker">Volunteer · Serve · Make a Difference</span><h1>Give your time.<br><span>Make a lasting difference.</span></h1><p class="lid-sub">Meaningful change happens when people invest in one another.</p><p class="bp-intro">At Life in Darkness, volunteers help expand educational access, strengthen families, support underserved populations and create opportunities for individuals and communities to thrive.</p><p class="bp-intro">Whether you bring professional experience, creative skills, a passion for serving young people or a heart for community involvement, there are meaningful ways to contribute.</p><div class="bp-actions"><a class="bp-button" href="#ways-to-serve">Explore Volunteer Opportunities</a><a class="bp-button bp-button-secondary" href="#apply">Apply to Volunteer</a></div></div>
+    <div class="bp-frame bp-hero-photo"><img fetchpriority="high" src="assets/images/home-hero-1024.webp" srcset="assets/images/home-hero-640.webp 640w, assets/images/home-hero-1024.webp 1024w, assets/images/home-hero-1448.webp 1448w" sizes="(max-width: 860px) 100vw, 50vw" width="1448" height="1086" alt=""></div>
+  </div></section>
+
+  <section class="bp-section bp-wrap" id="ways-to-serve"><div class="bp-section-header"><span class="bp-kicker">01 · Ways to serve</span></div>
+    <h2>Your strengths can <span>make a difference.</span></h2>
+    <div class="lid-ways"><div class="lid-way"><span>01</span><div><h3>Youth Development Support</h3><p>Support educational activities, learning environments and youth development initiatives that encourage resilience, confidence, character and leadership.</p></div></div><div class="lid-way"><span>02</span><div><h3>Foster Youth &amp; Transitional Adulthood Support</h3><p>Assist with educational resources, community engagement and developmental opportunities for foster youth and young adults preparing for independence.</p></div></div><div class="lid-way"><span>03</span><div><h3>Family &amp; Caregiver Program Support</h3><p>Support family education initiatives, caregiver resources, workshops and community events that promote healthier relationships and stronger families.</p></div></div><div class="lid-way"><span>04</span><div><h3>First Responder &amp; Veteran Initiatives</h3><p>Assist with community outreach, educational resources, events and initiatives supporting first responders, veterans and their families.</p></div></div><div class="lid-way"><span>05</span><div><h3>Program &amp; Educational Support</h3><p>Contribute to educational material preparation, workshop coordination, participant resources and program administration.</p></div></div><div class="lid-way"><span>06</span><div><h3>Community Outreach &amp; Events</h3><p>Help build community connections, coordinate events, support awareness initiatives and expand access to Life in Darkness programs.</p></div></div><div class="lid-way"><span>07</span><div><h3>Fundraising &amp; Grant Support</h3><p>Assist with grant research, fundraising campaigns, donor engagement, sponsorship outreach and community development initiatives.</p></div></div><div class="lid-way"><span>08</span><div><h3>Digital &amp; Creative Support</h3><p>Contribute your skills in graphic design, photography, videography, social media, writing, website development or digital communications.</p></div></div><div class="lid-way"><span>09</span><div><h3>Faith &amp; Community Engagement</h3><p>Help connect congregations, community organizations and local networks with educational resources, volunteer opportunities and charitable initiatives.</p></div></div><div class="lid-way"><span>10</span><div><h3>Professional &amp; Administrative Support</h3><p>Share your expertise in nonprofit administration, technology, research, finance, organizational development or other professional areas that strengthen our capacity to serve.</p></div></div></div>
   </section>
 
-  <section class="section section-warm">
-    <div class="container" style="text-align:center;">
-      <div class="section-label">The Standard</div>
-      <h2 class="section-title">One Screening Standard. Every Role.</h2>
-      <p class="section-desc" style="max-width:650px;margin-left:auto;margin-right:auto;">Every volunteer in any role — program-facing or not — completes background check and LiveScan fingerprint screening, reference checks, and a code of conduct. Volunteers in contact with youth or families additionally complete mandated reporter training. Formation roles receive structured training before serving a cohort.</p>
-    </div>
+  <section class="section lid-green" id="standards"><div class="container">
+    <div class="bp-split"><div><div class="section-label">02 · Our volunteer standards</div><h2>Serving with integrity, compassion <em>and responsibility.</em></h2><p class="lid-copy" style="margin-top:20px">Life in Darkness prioritizes the safety, dignity and well-being of the individuals and communities we serve.</p></div>
+    <div><span class="lid-list-label">Our volunteer onboarding process includes:</span><ul class="lid-list"><li>Volunteer application and role assessment</li><li>Background checks and Live Scan fingerprint screening</li><li>Reference checks</li><li>Code of conduct and confidentiality requirements</li><li>Role-specific orientation and training</li><li>Additional safeguarding and mandated reporter training for applicable roles</li></ul><p class="lid-scope-note lid-copy">Volunteers supporting educational programming must complete the appropriate preparation and receive authorization before participating in program delivery.</p></div></div>
+  </div></section>
+
+  <section class="bp-section bp-wrap" id="journey"><div class="bp-section-header"><span class="bp-kicker">03 · The volunteer journey</span></div>
+    <h2>From interest to <span>meaningful service.</span></h2>
+    <div class="bp-steps bp-frame"><article class="bp-step"><div class="bp-step-top"><strong>01</strong><small>→</small></div><h3>Apply</h3><p>Share your interests, experience, skills and availability.</p></article><article class="bp-step"><div class="bp-step-top"><strong>02</strong><small>→</small></div><h3>Connect</h3><p>Meet with our team to explore opportunities that align with your strengths and our organizational needs.</p></article><article class="bp-step"><div class="bp-step-top"><strong>03</strong><small>→</small></div><h3>Prepare</h3><p>Complete applicable screening, orientation and training requirements.</p></article><article class="bp-step"><div class="bp-step-top"><strong>04</strong><small></small></div><h3>Serve</h3><p>Contribute through an approved volunteer assignment that supports our charitable mission.</p></article></div>
   </section>
 
-  <section class="section section-dark">
-    <div class="container" style="text-align:center;">
-      <div class="section-label">Opportunities</div>
-      <h2 class="section-title">Ways to Serve</h2>
-      <p class="section-desc" style="max-width:600px;margin-left:auto;margin-right:auto;">Choose the role that fits your skills and availability.</p>
-      <div class="vol-roles" style="text-align:left;">
-        <div class="vol-card">
-          <div class="vol-card-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
-          <h3>Grief Formation Guide</h3>
-          <p>Support small-group grief formation sessions using structured curriculum. Structured training and screening required before serving.</p>
-          <div class="vol-commitment">4 hours/week · one cohort cycle</div>
-        </div>
-        <div class="vol-card">
-          <div class="vol-card-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <h3>Family Formation Mentor</h3>
-          <p>Support families in structured formation programming for blended-household transitions. Screening and training required.</p>
-          <div class="vol-commitment">2 hours/week ongoing</div>
-        </div>
-        <div class="vol-card">
-          <div class="vol-card-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-          <h3>Faith Community Liaison</h3>
-          <p>Connect your congregation with Life in Darkness formation programming and workshop cohorts.</p>
-          <div class="vol-commitment">Flexible schedule</div>
-        </div>
-        <div class="vol-card">
-          <div class="vol-card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-          <h3>Digital &amp; Creative Support</h3>
-          <p>Help with social media content, graphic design, video production, or website updates. Work remotely on your own schedule.</p>
-          <div class="vol-commitment">5 hours/week remote</div>
-        </div>
-        <div class="vol-card">
-          <div class="vol-card-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-          <h3>Community Engagement Support</h3>
-          <p>Support community outreach, event coordination, and engagement initiatives in Canyon Lake.</p>
-          <div class="vol-commitment">3 hours/week remote</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-warm">
-    <div class="container">
-      <form name="volunteer" method="POST" data-netlify="true" action="/thank-you.html" netlify-honeypot="bot-field" class="vol-form">
+  <section class="bp-section bp-wrap" id="apply"><div class="bp-section-header"><span class="bp-kicker">04 · Volunteer application</span></div>
+    <div class="lid-apply-stack"><h2>Take the <span>first step.</span></h2>
+    <div class="lid-form-panel">
+      <form name="volunteer" method="POST" data-netlify="true" action="/thank-you.html" netlify-honeypot="bot-field" class="contact-form">
         <input type="hidden" name="form-name" value="volunteer">
-        <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
-        <h3>Apply to Volunteer</h3>
-        <div class="form-row">
-          <div><label>First Name</label><input type="text" name="firstName" placeholder="First name" required aria-label="First name"></div>
-          <div><label>Last Name</label><input type="text" name="lastName" placeholder="Last name" required aria-label="Last name"></div>
-        </div>
-        <div class="form-row">
-          <div><label>Email</label><input type="email" name="email" placeholder="your@email.com" required aria-label="your@email.com"></div>
-          <div><label>Phone</label><input type="tel" name="phone" placeholder="(000) 000-0000" aria-label="(000) 000-0000"></div>
-        </div>
-        <div class="form-full">
-          <label>Area of Interest</label>
-          <select name="interest" required aria-label="Area of interest">
-            <option value="">Select a volunteer role...</option>
-            <option>Grief Formation Guide</option>
-            <option>Family Formation Mentor</option>
-            <option>Faith Community Liaison</option>
-            <option>Digital &amp; Creative Support</option>
-            <option>Community Engagement Support</option>
-            <option>Other / Open to Anything</option>
-          </select>
-        </div>
-        <div class="form-full">
-          <label>Tell Us About Yourself</label>
-          <textarea name="about" placeholder="Share a bit about your background, what drew you to Life in Darkness, and how you hope to serve..." required aria-label="Share a bit about your background, what drew you to Life in Darkness, and how you hope to serve"></textarea>
-        </div>
-        <div class="form-full" style="display:flex;align-items:flex-start;gap:.5rem;margin-top:1rem;"><input type="checkbox" name="consent" id="consent-1" required style="margin-top:4px;width:auto;">
-              <label for="consent-1" style="font-size:.8rem;color:var(--text-mid);">I consent to Life in Darkness collecting and storing the information submitted in this form. See our <a href="privacy.html" style="color:var(--lid-green);">Privacy Policy</a>.</label></div>
-        <button type="submit">Submit Application</button>
-      <p style="font-size:.78rem;color:var(--text-dark, #3a382f);opacity:.85;line-height:1.6;margin-top:.85rem;">This form is not monitored for emergencies. A team member will respond within two business days.</p></form>
-    </div>
+        <p class="hidden"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="form-row"><div class="form-group"><label for="v-first">First Name *</label><input type="text" id="v-first" name="firstName" required autocomplete="given-name"></div><div class="form-group"><label for="v-last">Last Name *</label><input type="text" id="v-last" name="lastName" required autocomplete="family-name"></div></div>
+        <div class="form-row"><div class="form-group"><label for="v-email">Email Address *</label><input type="email" id="v-email" name="email" required autocomplete="email"></div><div class="form-group"><label for="v-phone">Phone Number</label><input type="tel" id="v-phone" name="phone" autocomplete="tel"></div></div>
+        <div class="form-group"><label for="v-city">City &amp; State</label><input type="text" id="v-city" name="cityState" autocomplete="address-level2"></div>
+        <fieldset class="form-group lid-fieldset"><legend>Are you 18 years of age or older? *</legend><div class="lid-choice"><label><input type="radio" name="adult" value="Yes" required><span>Yes</span></label><label><input type="radio" name="adult" value="No"><span>No</span></label></div></fieldset>
+        <div class="form-group"><label for="v-interest">Area of Interest *</label><select id="v-interest" name="interest" required><option value="">Select an area</option><option>Youth Development</option><option>Foster Youth &amp; Transitional Adulthood</option><option>Family &amp; Caregiver Support</option><option>First Responder &amp; Veteran Initiatives</option><option>Program &amp; Educational Support</option><option>Community Outreach &amp; Events</option><option>Fundraising &amp; Grant Support</option><option>Digital &amp; Creative Support</option><option>Faith &amp; Community Engagement</option><option>Professional &amp; Administrative Support</option><option>Other / Open to Opportunities</option></select></div>
+        <fieldset class="form-group lid-fieldset"><legend>Preferred Volunteer Format</legend><div class="lid-choice"><label><input type="radio" name="format" value="In Person"><span>In Person</span></label><label><input type="radio" name="format" value="Remote"><span>Remote</span></label><label><input type="radio" name="format" value="Hybrid"><span>Hybrid</span></label><label><input type="radio" name="format" value="Flexible"><span>Flexible</span></label></div></fieldset>
+        <fieldset class="form-group lid-fieldset"><legend>General Availability</legend><div class="lid-choice"><label><input type="checkbox" name="availability[]" value="Weekdays"><span>Weekdays</span></label><label><input type="checkbox" name="availability[]" value="Evenings"><span>Evenings</span></label><label><input type="checkbox" name="availability[]" value="Weekends"><span>Weekends</span></label><label><input type="checkbox" name="availability[]" value="Flexible"><span>Flexible</span></label></div></fieldset>
+        <div class="form-group"><label for="v-about">Tell Us About Yourself</label><textarea id="v-about" name="about" rows="6" placeholder="Share your interests, relevant experience, professional skills and what inspires you to volunteer with Life in Darkness."></textarea></div>
+        <label class="lid-consent"><input type="checkbox" name="consent" required><span>I consent to Life in Darkness processing the information provided for volunteer application and coordination purposes in accordance with its <a href="privacy.html">Privacy Policy</a>.</span></label>
+        <button type="submit" class="btn-primary">Submit Application</button>
+        <p class="bp-note">Volunteer assignments are coordinated according to organizational needs, availability, eligibility and applicable screening requirements.</p>
+      </form>
+    </div></div>
   </section>
 
-  <section class="eqgenix-bridge">
-    <div class="bridge-inner">
-      <div>
-        <div class="bridge-logo">EQGenix</div>
-      </div>
-      <div class="bridge-text">
-        <p>Life in Darkness is a 501(c)(3) nonprofit organization. The curricula and instruments it delivers are the intellectual property of <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a>, with a written license agreement pending approval by disinterested directors. Two organizations. Two missions. Independent governance, openly disclosed.</p>
-      </div>
-    </div>
-  </section>
-
+  <section class="bp-section bp-wrap" id="every-contribution"><div class="bp-callout lid-cta-compact">
+    <div><h2>Every contribution <span>matters.</span></h2></div>
+    <div><p>Together, we can expand opportunities, strengthen families and build more resilient communities.</p><div class="bp-actions"><a class="bp-button" href="#apply">Become a Volunteer</a><a class="bp-button bp-button-secondary" href="partner.html">Partner With Us</a><a class="bp-button bp-button-secondary" href="give.html">Support Our Mission</a></div></div>
+  </div></section>
   <section class="newsletter">
-    <h3>Stay Connected to the Light</h3>
+    <h2>Stay Connected to the Light</h2>
     <p>Field notes, program updates, and community stories, delivered with care.</p>
-    <form name="newsletter" method="POST" data-netlify="true" class="newsletter-form"><input type="hidden" name="form-name" value="newsletter">
-      <input type="email" name="email" placeholder="Your email address" aria-label="Email address" required>
+    <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" class="newsletter-form"><input type="hidden" name="form-name" value="newsletter"><p hidden><label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <input type="email" name="email" placeholder="Your email address" aria-label="Email address" autocomplete="email" inputmode="email" required>
       <button type="submit">Subscribe</button>
-      <label style="display:inline-flex;align-items:center;gap:6px;font-size:11px;color:#faf8f4;white-space:nowrap;text-align:left;cursor:pointer;"><input type="checkbox" name="privacy-consent" required style="flex:none;width:14px;height:14px;margin:0;accent-color:#c8a45e;">I agree to the&nbsp;<a href="privacy.html" style="color:inherit;text-decoration:underline;">privacy policy</a>.</label>
+      <label class="nl-consent"><input type="checkbox" name="privacy-consent" required><span>I agree to the <a href="privacy.html">privacy policy</a>.</span></label>
       
     <p style="font-size:.78rem;color:rgba(250,248,244,.8);line-height:1.6;margin-top:.85rem;">This form is not monitored for emergencies. A team member will respond within two business days.</p></form>
   </section>
@@ -209,48 +131,23 @@
 <footer class="footer">
   <div class="footer-grid">
     <div class="footer-brand">
-      <div style="display: flex; align-items: center; gap: 0.35rem;">
-        <div class="nav-logo-icon" style="width: 24px; height: 36px;"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
-        <div class="nav-logo-text" style="font-size: 1.1rem;">Life in <span>Darkness</span></div>
-      </div>
-      <p>A 501(c)(3) nonprofit expanding access to emotional and cognitive capacity programs for the communities that need them most. Core frameworks developed by EQGenix Inc.</p>
+      <a href="index.html" class="footer-logo"><img src="assets/images/logo.png" width="259" height="737" alt="" class="nav-logo-img"><span class="nav-logo-text">Life in <span>Darkness</span></span></a>
+      <p>A 501(c)(3) nonprofit expanding access to education, personal development and community resources that strengthen individuals, families and underserved communities.</p>
+      <p class="footer-ein">EIN: 33-1336378</p>
+      <p class="footer-contact"><a href="tel:888-543-3127">888-543-3127</a><a href="mailto:contact@lifeindarkness.org">contact@lifeindarkness.org</a></p>
     </div>
-    <div class="footer-col">
-      <h4>Who We Build</h4>
-      <a href="respond.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Respond</a>
-      <a href="sovereign-shield.html" style="color:#8fb3d9;">Sovereign Shield™</a>
-      <a href="sovereign-station.html" style="margin-bottom:1.1rem;color:#8fb3d9;">Sovereign Station™</a>
-      <a href="rising.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Are Rising</a>
-      <a href="grit-to-genius.html" style="margin-bottom:1.1rem;color:#8fb3d9;">Grit to Genius™</a>
-      <a href="hold-the-line.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Hold the Line</a>
-      <a href="mission-ready-civilians.html" style="color:#8fb3d9;">Mission-Ready Civilian™</a>
-      <a href="sacred-deposits-workshops.html" style="color:#8fb3d9;">Sacred Deposits™</a>
-    </div>
-    <div class="footer-col">
-      <h4>Get Involved</h4>
-      <a href="partner.html">Partner</a>
-      <a href="funders.html">For Funders</a>
-      <a href="serve.html">Serve</a>
-      <a href="lounge.html">The Lounge</a>
-      <a href="resources.html">Resources</a>
-    </div>
-    <div class="footer-col">
-      <h4>Connect</h4>
-      <a href="help.html">Get Help Now</a>
-      <a href="about.html">Our Story</a>
-      <a href="news.html">News &amp; Media</a>
-      <a href="accountability.html">Accountability</a>
-      <a href="contact.html">Contact Us</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </div>
+    <details class="footer-col" open><summary><h4>Who We Serve</h4></summary><nav aria-label="Who We Serve"><a href="respond.html">Those Who Respond</a><a href="rising.html">Those Who Are Rising</a><a href="hold-the-line.html">Those Who Hold the Line</a><a href="programs.html">Explore All Programs</a><a href="help.html">Find Your Path</a></nav></details>
+    <details class="footer-col" open><summary><h4>Our Programs</h4></summary><nav aria-label="Our Programs"><a href="sovereign-shield.html">Sovereign Shield™</a><a href="sovereign-station.html">Sovereign Station™</a><a href="behind-both-badges.html">Behind Both Badges™</a><a href="grit-to-genius.html">Grit to Genius™</a><a href="foster-youth.html">Foster Youth Formation</a><a href="self-command.html">Self-Command Academy™</a><a href="vantage.html">VANTAGE™</a><a href="lost-boys-to-leaders.html">Lost Boys to Leaders</a><a href="sacred-deposits-workshops.html">Sacred Deposits™</a><a href="mission-ready-civilians.html">Mission-Ready Civilian™</a><a href="caregiver-formation.html">Resource &amp; Kinship Caregiver Formation</a></nav></details> <details class="footer-col" open><summary><h4>Our Focus</h4></summary><nav aria-label="Our Focus"><a href="rising.html">Youth Development &amp; Resiliency</a><a href="foster-youth.html">Foster Care &amp; Transitional Adulthood</a><a href="self-command.html">Emotional &amp; Behavioral Development</a><a href="hold-the-line.html">Family Strengthening &amp; Caregiver Education</a><a href="respond.html">First Responder Well-Being</a><a href="mission-ready-civilians.html">Veteran Transition &amp; Readiness</a></nav></details>
+    <details class="footer-col" open><summary><h4>Get Involved</h4></summary><nav aria-label="Get Involved"><a href="partner.html">Become a Partner</a><a href="funders.html">For Funders</a><a href="corporate-partners.html">Corporate Partnerships</a><a href="faith-communities.html">Faith Communities</a><a href="serve.html">Volunteer With Us</a><a href="give.html">Support Our Mission</a><a href="resources.html">Resources</a><a href="community-resources.html">Community Resources</a><a href="lounge.html">The Lounge</a></nav></details>
+    <details class="footer-col" open><summary><h4>Our Organization</h4></summary><nav aria-label="Our Organization"><a href="about.html">Our Story</a><a href="impact.html">Our Impact</a><a href="news.html">News &amp; Media</a><a href="accountability.html">Accountability &amp; Transparency</a><a href="contact.html">Contact Us</a></nav></details>
   </div>
   <div class="footer-bottom">
-    <p>&copy; 2026 Life in Darkness. All rights reserved. EIN: 33-1336378</p>
-    <div class="footer-powered">
-      Curriculum developed by <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a> &middot; Built, Not Downloaded.&trade;
-    </div>
+    <p>&copy; 2026 Life in Darkness. All rights reserved.</p>
+    <nav class="footer-legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="accessibility.html">Accessibility</a></nav>
+    <p>Life in Darkness is a registered 501(c)(3) nonprofit organization.</p>
   </div>
 </footer>
 
+<script src="assets/js/lid-nav.js"></script>
 </body>
 </html>

@@ -1,221 +1,176 @@
 /**
- * Life in Darkness — Main JavaScript
- * Production-ready static site interactions
+ * Life in Darkness — Main JavaScript (adapted for the redesigned site)
+ * Mobile navigation, dropdowns and their ARIA state live in lid-nav.js.
  */
-
 (function () {
   'use strict';
+  var cfg = window.LID_CONFIG || {};
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ═══════════════════════════════════════
-     NAVIGATION — scroll effect
-     ═══════════════════════════════════════ */
-  const nav = document.getElementById('mainNav');
-
-  function handleScroll() {
-    if (!nav) return;
-    if (window.scrollY > 60) {
-      nav.classList.add('scrolled');
-    } else {
-      nav.classList.remove('scrolled');
-    }
-  }
-
+  /* NAV — scroll state */
+  var nav = document.getElementById('mainNav');
+  function handleScroll() { if (nav) nav.classList.toggle('scrolled', window.scrollY > 60); }
   window.addEventListener('scroll', handleScroll, { passive: true });
-  handleScroll(); // run on load for internal pages
+  handleScroll();
 
-  /* ═══════════════════════════════════════
-     MOBILE MENU
-     ═══════════════════════════════════════ */
-  const mobileToggle = document.getElementById('mobileToggle');
-  const navLinks = document.querySelector('.nav-links');
-
-  if (mobileToggle && navLinks) {
-    mobileToggle.addEventListener('click', function () {
-      navLinks.classList.toggle('mobile-open');
-    });
-
-    // Close mobile menu when a navigation link is clicked —
-    // but NOT the "Our Work" accordion trigger, which opens/closes in place
-    navLinks.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        if (window.innerWidth <= 1140 && link.hasAttribute('aria-haspopup')) return;
-        navLinks.classList.remove('mobile-open');
-      });
-    });
-
-    // Close only when actually crossing into desktop width.
-    // Mobile browsers fire resize when the URL bar shows/hides on scroll,
-    // so we track width and ignore height-only changes.
-    var lastWidth = window.innerWidth;
-    window.addEventListener('resize', function () {
-      if (window.innerWidth === lastWidth) return;
-      lastWidth = window.innerWidth;
-      if (window.innerWidth > 1140) {
-        navLinks.classList.remove('mobile-open');
-      }
-    });
-  }
-
-  /* ═══════════════════════════════════════
-     SMOOTH SCROLL for same-page anchors
-     ═══════════════════════════════════════ */
-  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-    anchor.addEventListener('click', function (e) {
-      var targetId = this.getAttribute('href');
-      if (targetId.length <= 1) return; // bare "#"
-      var target = document.querySelector(targetId);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
+  /* SMOOTH SCROLL for same-page anchors (skips links handled by page scripts) */
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.defaultPrevented) return;
+      var id = a.getAttribute('href');
+      if (id.length <= 1) return;
+      var t = document.getElementById(id.slice(1));
+      if (!t) return;
+      e.preventDefault();
+      var navH = nav ? nav.getBoundingClientRect().height : 0;
+      window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - navH - 16, behavior: reduceMotion ? 'auto' : 'smooth' });
+      if (history.replaceState) history.replaceState(null, '', id);
+      if (!t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');
+      t.focus({ preventScroll: true });
     });
   });
 
-  /* ═══════════════════════════════════════
-     INTERSECTION OBSERVER — scroll reveal
-     ═══════════════════════════════════════ */
-  var revealTargets = document.querySelectorAll(
-    '.pillar-card, .program-card, .process-step, .testimonial, .donate-tier, .transparency-card'
-  );
-
-  if (revealTargets.length > 0 && 'IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-            observer.unobserve(entry.target); // only animate once
-          }
-        });
-      },
-      { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
-    );
-
+  /* SCROLL REVEAL — skipped when the visitor prefers reduced motion */
+  var revealTargets = document.querySelectorAll('.pillar-card, .program-card, .process-step, .testimonial, .transparency-card');
+  if (!reduceMotion && revealTargets.length && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.style.opacity = '1';
+        en.target.style.transform = 'none';
+        io.unobserve(en.target);
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
     revealTargets.forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) return; // already on screen: no flash
       el.style.opacity = '0';
-      el.style.transform = 'translateY(20px)';
-      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-      observer.observe(el);
+      el.style.transform = 'translateY(16px)';
+      el.style.transition = 'opacity .5s ease, transform .5s ease';
+      io.observe(el);
     });
   }
 
-  /* ═══════════════════════════════════════
-     NEWSLETTER FORM (Netlify submission)
-     ═══════════════════════════════════════ */
-  document.querySelectorAll('.newsletter-form').forEach(function (form) {
+  /* FORMS — Netlify submission. Success is shown ONLY after an HTTP 2xx response.
+     On failure, entered information is preserved and an accessible error is announced. */
+  function statusEl(form) {
+    var s = form.querySelector('.lid-form-status');
+    if (!s) {
+      s = document.createElement('p');
+      s.className = 'lid-form-status';
+      s.setAttribute('role', 'status');
+      s.setAttribute('aria-live', 'polite');
+      form.appendChild(s);
+    }
+    return s;
+  }
+  function post(form) {
+    return fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(new FormData(form)).toString()
+    }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res;
+    });
+  }
+  function firstInvalid(form) {
+    var bad = form.querySelector(':invalid:not(fieldset):not(form)');
+    if (bad) {
+      form.querySelectorAll('[aria-invalid="true"]').forEach(function (el) { el.removeAttribute('aria-invalid'); });
+      bad.setAttribute('aria-invalid', 'true');
+      bad.focus();
+      if (bad.reportValidity) bad.reportValidity();
+    }
+    return bad;
+  }
+
+  document.querySelectorAll('form.newsletter-form').forEach(function (form) {
+    form.setAttribute('novalidate', '');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var input = form.querySelector('input[type="email"]');
-      var btn = form.querySelector('button');
-      if (input && input.value && input.value.includes('@')) {
-        var formData = new FormData(form);
-        fetch('/', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(formData).toString()
-        }).then(function() {
-          btn.textContent = 'Subscribed ✓';
-          btn.style.background = 'var(--lid-green-pale)';
-          input.value = '';
-          setTimeout(function () {
-            btn.textContent = 'Subscribe';
-            btn.style.background = '';
-          }, 3000);
-        }).catch(function() {
-          btn.textContent = 'Error — try again';
-          setTimeout(function () { btn.textContent = 'Subscribe'; }, 3000);
-        });
-      } else if (input) {
-        input.style.borderColor = 'var(--accent-rose)';
-        setTimeout(function () {
-          input.style.borderColor = '';
-        }, 2000);
-      }
-    });
-  });
-})();
-
-
-/* ═══════════════════════════════════════
-   FORM AJAX SUBMISSION — stay on page
-   ═══════════════════════════════════════ */
-(function() {
-  var forms = document.querySelectorAll('form[data-netlify="true"]:not(.newsletter-form)');
-  forms.forEach(function(form) {
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      var btn = form.querySelector('button[type="submit"]');
-      var origText = btn.textContent;
-      btn.textContent = 'Sending...';
-      btn.disabled = true;
-
-      var formData = new FormData(form);
-      fetch('/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams(formData).toString()
-      }).then(function() {
-        form.innerHTML = '<div style="text-align:center;padding:3rem 1rem;">' +
-          '<div style="width:56px;height:56px;margin:0 auto 1.25rem;border-radius:50%;background:#3a5438;display:flex;align-items:center;justify-content:center;">' +
-          '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>' +
-          '<h3 style="font-family:Cormorant Garamond,serif;font-size:1.8rem;font-weight:400;color:#2a2520;margin-bottom:.5rem;">Thank You</h3>' +
-          '<p style="font-family:DM Sans,sans-serif;font-size:.95rem;color:#6b6560;line-height:1.6;">Your message has been received. A real person on our team will follow up with you personally.</p>' +
-          '</div>';
-      }).catch(function() {
-        btn.textContent = 'Error — please try again';
-        btn.disabled = false;
-        setTimeout(function() { btn.textContent = origText; }, 3000);
+      if (firstInvalid(form)) return;
+      var btn = form.querySelector('button[type="submit"], button');
+      var label = btn ? btn.textContent : '';
+      var s = statusEl(form);
+      if (btn) { btn.disabled = true; btn.textContent = 'Subscribing…'; }
+      s.className = 'lid-form-status';
+      s.textContent = '';
+      post(form).then(function () {
+        var input = form.querySelector('input[type="email"]');
+        if (input) input.value = '';
+        s.classList.add('is-success');
+        s.textContent = 'Thank you. You are subscribed.';
+      }).catch(function () {
+        s.classList.add('is-error');
+        s.textContent = 'We could not complete your subscription. Please check your connection and try again.';
+      }).then(function () {
+        if (btn) { btn.disabled = false; btn.textContent = label; }
       });
     });
   });
-})();
 
-
-
-
-/* ═══ SOLICITATION GATE (sitewide) ═══ */
-(function(){
-  var cfg = window.LID_CONFIG || {};
-  if (cfg.SOLICITATION_ENABLED) return;
-  document.querySelectorAll('a[href*="qgiv.com"], a[href*="donate"], a[href*="give.html"]').forEach(function(a){
-    a.href = 'contact.html';
-    a.removeAttribute('target'); a.removeAttribute('rel');
+  document.querySelectorAll('form[data-netlify="true"]:not(.newsletter-form)').forEach(function (form) {
+    form.setAttribute('novalidate', '');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (firstInvalid(form)) return;
+      var btn = form.querySelector('button[type="submit"]');
+      var label = btn ? btn.textContent : '';
+      var s = statusEl(form);
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+      s.className = 'lid-form-status';
+      s.textContent = '';
+      post(form).then(function () {
+        var done = document.createElement('div');
+        done.className = 'lid-form-success';
+        done.setAttribute('role', 'status');
+        done.setAttribute('tabindex', '-1');
+        done.innerHTML = '<h3>Thank you</h3><p>Your message has been received. A member of our team will respond within two business days.</p><p class="lid-form-note">This form is not monitored for emergencies. In crisis, call or text <a href="tel:988">988</a>; for immediate danger, call <a href="tel:911">911</a>.</p>';
+        form.replaceWith(done);
+        done.focus();
+      }).catch(function () {
+        s.classList.add('is-error');
+        s.textContent = 'Your message was not sent. Your information has been kept — please try again, or email contact@lifeindarkness.org.';
+        if (btn) { btn.disabled = false; btn.textContent = label; }
+      });
+    });
+    form.addEventListener('input', function (e) { if (e.target.getAttribute('aria-invalid') && e.target.checkValidity()) e.target.removeAttribute('aria-invalid'); });
   });
-})();
 
-
-/* ═══ ARIA STATE ═══ */
-(function(){
-  var toggle = document.getElementById('mobileToggle');
-  var links = document.querySelector('.nav-links');
-  if (toggle) {
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.addEventListener('click', function(){
-      toggle.setAttribute('aria-expanded', links && links.classList.contains('mobile-open') ? 'true' : 'false');
+  /* SOLICITATION GATE: preview is visual only; active checkout is production-only. */
+  var host = location.hostname.toLowerCase().replace(/^www\./, '');
+  var isProd = host === 'lifeindarkness.org';
+  var preview = !isProd && new URLSearchParams(location.search).get('giving-preview') === '1';
+  var liveGiving = isProd && cfg.SOLICITATION_ENABLED === true &&
+    typeof cfg.DONATION_URL === 'string' && /^https:\/\/www\.zeffy\.com\/en-US\/donation-form\/[a-z0-9-]+$/.test(cfg.DONATION_URL);
+  document.querySelectorAll('[data-giving]').forEach(function (el) {
+    if (!liveGiving && !preview) { el.remove(); return; }
+    el.hidden = false;
+    if (!liveGiving) {
+      el.setAttribute('data-giving-preview', '');
+      el.querySelectorAll('[data-preview-note]').forEach(function (note) { note.hidden = false; });
+      return;
+    }
+    el.querySelectorAll('button[data-donation-action]').forEach(function (btn) {
+      var a = document.createElement('a');
+      a.className = btn.className;
+      a.href = cfg.DONATION_URL;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = btn.textContent;
+      var hint = document.createElement('span');
+      hint.className = 'sr-only';
+      hint.textContent = ' (opens secure Zeffy form in a new tab)';
+      a.appendChild(hint);
+      btn.replaceWith(a);
+    });
+  });
+  document.querySelectorAll('[data-giving-off]').forEach(function (el) { if (liveGiving) el.remove(); });
+  if (!liveGiving) {
+    document.querySelectorAll('a[href*="zeffy.com"], a[href*="paypal.com"], a[href*="qgiv.com"], a[href*="givebutter"], a[href*="donorbox"], a[href*="stripe.com"], a[href*="checkout"]').forEach(function (a) {
+      (a.closest('li') || a).remove();
     });
   }
-  document.querySelectorAll('.nav-drop').forEach(function(drop){
-    var trigger = drop.querySelector('a[aria-haspopup]');
-    if (!trigger) return;
-    function set(v){ trigger.setAttribute('aria-expanded', v); }
-    drop.addEventListener('mouseenter', function(){ set('true'); });
-    drop.addEventListener('mouseleave', function(){ set('false'); });
-    drop.addEventListener('focusin', function(){ set('true'); });
-    drop.addEventListener('focusout', function(){ set('false'); });
-  });
-})();
 
-/* ═══ MOBILE ACCORDION: Our Work starts closed ═══ */
-(function(){
-  document.querySelectorAll('.nav-drop').forEach(function(drop){
-    var trigger = drop.querySelector('a[aria-haspopup]');
-    if (!trigger) return;
-    trigger.addEventListener('click', function(e){
-      if (window.innerWidth > 1140) return; // desktop hover behavior untouched
-      e.preventDefault();
-      var open = drop.classList.toggle('drop-open');
-      trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  });
+  /* ANALYTICS — intentionally none. ANALYTICS_ENABLED must remain false. */
 })();

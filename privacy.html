@@ -19,209 +19,77 @@
   <title>Privacy Policy | Life in Darkness</title>
   <link rel="canonical" href="https://www.lifeindarkness.org/privacy">
   <meta property="og:url" content="https://www.lifeindarkness.org/privacy">
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css">
-<style>
-#policy-toc a:hover { color: var(--lid-green); }
-@media (max-width: 768px) {
-  #policy-grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
-  #policy-toc { position: static !important; }
-}
-</style>
+
+  <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-condensed-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/lid-industry.css">
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="crisis-bar" style="position:fixed;top:0;left:0;right:0;z-index:1001;display:flex;justify-content:center;align-items:center;gap:6px;padding:6px 24px;background:#EEF3E7;border-bottom:1px solid #DCE3D4;font-size:11px;color:#4A5844;">In crisis? Call or text <a href="tel:988" style="color:#33532E;font-weight:600;">988</a>.</div>
 <nav class="nav" id="mainNav">
   <a href="index.html" class="nav-logo">
-    <div class="nav-logo-icon"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
+    <div class="nav-logo-icon"><img src="assets/images/logo.png" width="259" height="737" alt="Life in Darkness" class="nav-logo-img"></div>
     <div class="nav-logo-text">Life in <span>Darkness</span></div>
   </a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="help.html">Find Your Path</a></li>
-    <li class="nav-drop">
-      <a href="programs.html" aria-haspopup="true" aria-expanded="false">Our Work <span class="nav-caret" aria-hidden="true">▾</span></a>
-      <div class="nav-drop-menu">
-        <div class="nav-drop-col">
-          <span class="nav-drop-label">Three Doors · Formation Pathways</span>
-          <a href="programs.html">All Programs<small>The full portfolio</small></a>
-          <a href="respond.html">Those Who Respond<small>Sovereign Shield™ · Sovereign Station™</small></a>
-          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Youth</small></a>
-          <a href="hold-the-line.html">Those Who Hold the Line<small>Mission-Ready Civilian™ · Sacred Deposits™</small></a>
-          <span class="nav-drop-attr">Curriculum by EQGenix Inc. · Licensing subject to confirmation</span>
-        </div>
-      </div>
-    </li>
+  <ul class="nav-links" id="siteNavLinks">
+    <li class="nav-drop"><a href="programs.html" aria-haspopup="true" aria-expanded="false">Programs <span class="nav-caret" aria-hidden="true">▾</span></a><div class="nav-drop-menu ed-menu-wide"><div class="nav-drop-col"><span class="nav-drop-label">By need</span><a href="programs.html">All Programs</a><a href="foster-youth.html">Foster Youth</a><a href="self-command.html">Anger Management</a><a href="vantage.html">Transitional Adulthood</a><a href="caregiver-formation.html">Caregiver Education</a><a href="grit-to-genius.html">Youth Development</a></div><div class="nav-drop-col"><span class="nav-drop-label">Who we serve</span><a href="respond.html">First Responders</a><a href="rising.html">Youth &amp; Young Adults</a><a href="hold-the-line.html">Families &amp; Veterans</a><a href="lost-boys-to-leaders.html">Boys &amp; Young Men</a></div></div></li>
+    <li class="nav-drop"><a href="about.html" aria-haspopup="true" aria-expanded="false">About <span class="nav-caret" aria-hidden="true">▾</span></a><div class="nav-drop-menu"><div class="nav-drop-col"><a href="about.html">Our Story &amp; Mission</a><a href="impact.html">Impact &amp; Evaluation</a><a href="accountability.html">Accountability</a><a href="news.html">News &amp; Media</a></div></div></li>
+    <li><a href="resources.html">Resources</a></li>
     <li><a href="partner.html">Partner</a></li>
-    <li><a href="impact.html">Impact</a></li>
-    <li class="nav-drop">
-      <a href="resources.html" aria-haspopup="true" aria-expanded="false">Learn <span class="nav-caret" aria-hidden="true">▾</span></a>
-      <div class="nav-drop-menu">
-        <div class="nav-drop-col">
-          <a href="resources.html">Resources<small>The utility library</small></a>
-          <a href="lounge.html">The Lounge<small>Stay in the work</small></a>
-          <a href="funders.html">For Funders<small>Funding priorities &amp; due diligence</small></a>
-          <a href="accountability.html">Accountability<small>Governance &amp; disclosure</small></a>
-        </div>
-      </div>
-    </li>
-    <li><a href="about.html">About</a></li>
+    <li><a href="funders.html">For Funders</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a href="help.html" class="ed-nav-support">Find Your Path</a></li>
   </ul>
-  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-controls="siteNavLinks" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
-<main id="main">
-  <section class="page-hero">
-    <div class="section-label">Legal</div>
-    <h1>Privacy <em>Policy</em></h1>
-    <p>What we collect, why we collect it, and the rights you keep. Effective August 8, 2026.</p>
+<main id="main" class="bp-page lid-g2g lid-privacy lid-news">
+  <section class="bp-hero bp-wrap lid-about-hero"><div class="bp-split">
+    <div><span class="bp-kicker">Legal · Privacy &amp; Data Protection</span><h1>Privacy <span>policy.</span></h1><p class="lid-policy-date">Originally Effective: August 8, 2026</p></div>
+    <div class="lid-copy"><p>Life in Darkness respects the privacy, dignity and personal information of every individual, family, volunteer, donor and community partner who connects with our organization.</p><p>This Privacy Policy explains how we collect, use, maintain and protect personal information, as well as the choices and rights available to you.</p></div>
+  </div></section>
+
+  <section class="bp-section bp-wrap" id="at-a-glance"><div class="bp-section-header"><span class="bp-kicker">At a glance</span></div>
+    <h2 class="sr-only">Privacy at a glance</h2><div class="pillars-grid"><article class="pillar-card lid-area"><span class="lid-area-num">01</span><h3>Responsible Data Collection</h3><p>We collect information necessary to respond to inquiries, coordinate programs, manage volunteer applications and support our charitable operations.</p></article><article class="pillar-card lid-area"><span class="lid-area-num">02</span><h3>No Sale of Personal Information</h3><p>Life in Darkness does not sell or rent personal information or use it for targeted advertising.</p></article><article class="pillar-card lid-area"><span class="lid-area-num">03</span><h3>Privacy &amp; Safeguarding</h3><p>We recognize the importance of protecting personal information, particularly information involving minors, foster youth, families and vulnerable populations.</p></article><article class="pillar-card lid-area"><span class="lid-area-num">04</span><h3>Transparency &amp; Choice</h3><p>You may contact us to request access to, correction of or deletion of your personal information, subject to applicable legal and recordkeeping requirements.</p></article></div>
   </section>
 
-  <section class="section section-dark" style="padding-top:4rem;padding-bottom:4rem;">
-    <div class="container" style="text-align:center;">
-      <div class="section-label">At a Glance</div>
-      <div class="pillars-grid" style="margin-top:2.75rem;grid-template-columns:repeat(2,1fr);text-align:left;">
-        <div class="pillar-card"><h3>No Tracking</h3><p>No analytics, cookies, tracking pixels, third-party embeds, or advertising. Fonts are self-hosted. Visiting this site sends nothing to anyone.</p></div>
-        <div class="pillar-card"><h3>No Selling or Sharing</h3><p>We do not sell, share, rent, or disclose personal information to any third party.</p></div>
-        <div class="pillar-card"><h3>Consent First</h3><p>We collect only what you voluntarily submit through our forms, and no form submits without the consent checkbox selected.</p></div>
-        <div class="pillar-card"><h3>Your Rights</h3><p>Request access, correction, or deletion of anything you have submitted at any time — <a href="mailto:privacy@lifeindarkness.org" style="color:var(--lid-green);">privacy@lifeindarkness.org</a>.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-warm">
-    <div class="container" style="max-width:1000px;display:grid;grid-template-columns:220px 1fr;gap:3rem;align-items:start;" id="policy-grid">
-      <nav aria-label="Policy contents" style="position:sticky;top:100px;font-size:.8rem;line-height:2;border-left:1px solid rgba(58,84,56,.15);padding-left:1.25rem;" id="policy-toc">
-        <div class="section-label" style="margin-bottom:.5rem;">Contents</div>
-        <a href="#who-we-are" style="display:block;color:var(--text-mid);text-decoration:none;">Who We Are</a>
-        <a href="#what-we-collect" style="display:block;color:var(--text-mid);text-decoration:none;">What We Collect</a>
-        <a href="#how-we-collect" style="display:block;color:var(--text-mid);text-decoration:none;">How We Collect It</a>
-        <a href="#how-we-use" style="display:block;color:var(--text-mid);text-decoration:none;">How We Use It</a>
-        <a href="#sharing" style="display:block;color:var(--text-mid);text-decoration:none;">Sharing</a>
-        <a href="#minors" style="display:block;color:var(--text-mid);text-decoration:none;">Minors</a>
-        <a href="#your-rights" style="display:block;color:var(--text-mid);text-decoration:none;">Your Rights</a>
-        <a href="#in-development" style="display:block;color:var(--text-mid);text-decoration:none;">Provisions in Development</a>
-        <a href="#contact" style="display:block;color:var(--text-mid);text-decoration:none;">Contact</a>
-      </nav>
-      <div style="font-size:.95rem;line-height:1.8;color:var(--text-mid);">
-        <section id="who-we-are" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">01</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">Who We Are</h2>
-        </div>
-        <p>Life in Darkness is a California nonprofit public benefit corporation (EIN 33-1336378). This policy describes how we collect, use, and protect information submitted through this website.</p>
-      </section>
-        <section id="what-we-collect" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">02</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">What We Collect</h2>
-        </div>
-        <p>We collect only the information you voluntarily submit through our forms. Depending on the form, this may include:</p>
-        <p style="margin:.75rem 0;padding:1rem 1.25rem;border:1px solid rgba(58,84,56,.15);background:var(--cream);font-size:.9rem;">Name, email address, phone number, inquiry type, and message content (contact and inquiry forms); volunteer background narrative and area of interest (serve application); parent or guardian name and email (youth cohort interest); agency name, title, and department (agency inquiry).</p>
-        <p>The website is designed without advertising or marketing tracking, and fonts are self-hosted. Hosting and form service providers may process technical information necessary to operate, secure and deliver the website.</p>
-      </section>
-        <section id="how-we-collect" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">03</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">How We Collect It</h2>
-        </div>
-        <p>Form submissions are processed through Netlify Forms and delivered to Contact@lifeindarkness.org. Every form requires explicit consent before submission. No form submits without the consent checkbox selected.</p>
-      </section>
-        <section id="how-we-use" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">04</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">How We Use It</h2>
-        </div>
-        <p>Information submitted through our forms is used solely to respond to your inquiry, route you to the appropriate formation pathway, process your volunteer application, or complete your youth cohort pre-registration. Newsletter subscribers may receive the updates they requested. Other inquiry information is used for its stated purpose, subject to applicable law.</p>
-      </section>
-        <section id="sharing" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">05</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">Sharing</h2>
-        </div>
-        <p>We do not sell or rent personal information. Authorized staff and service providers may process information to operate the website and respond to inquiries; disclosures may also be required by law. Please do not send child case histories, medical records or other sensitive information through public forms.</p>
-      </section>
-        <section id="minors" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">06</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">Minors</h2>
-        </div>
-        <p>Youth program interest is submitted by a parent or guardian. The youth interest form is intended for adults and collects parent or guardian contact details, not child case information. Program participation requires a separate authorized consent process.</p>
-      </section>
-        <section id="your-rights" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">07</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">Your Rights</h2>
-        </div>
-        <p>You may request access to, correction of, or deletion of any information you have submitted. To exercise any of these rights, email <a href="mailto:privacy@lifeindarkness.org" style="color:var(--lid-green);font-weight:600;">privacy@lifeindarkness.org</a>.</p>
-      </section>
-        <section id="in-development" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">08</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">Provisions in Development</h2>
-        </div>
-        <p>Additional provisions covering federal victim-confidentiality obligations and our data retention schedule are in development with counsel and will be published here on completion.</p>
-      </section>
-        <section id="contact" style="margin-bottom:2.75rem;">
-        <div style="display:flex;align-items:baseline;gap:.9rem;margin-bottom:.75rem;">
-          <span style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;font-weight:300;color:var(--lid-green);">09</span>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;margin:0;">Contact</h2>
-        </div>
-        <p>For questions about this policy or how we handle information:<br>
-        <a href="mailto:privacy@lifeindarkness.org" style="color:var(--lid-green);font-weight:600;">privacy@lifeindarkness.org</a><br>
-        Life in Darkness · 888-543-3127</p>
-      </section>
-      </div>
-    </div>
+  <section class="bp-section bp-wrap" id="policy"><div class="lid-policy">
+    <nav class="lid-policy-toc" aria-label="Policy contents"><span class="lid-list-label">Contents</span><ol><li><a href="#p01"><span>01</span>Who We Are</a></li><li><a href="#p02"><span>02</span>Information We Collect</a></li><li><a href="#p03"><span>03</span>How We Collect Information</a></li><li><a href="#p04"><span>04</span>How We Use Information</a></li><li><a href="#p05"><span>05</span>Information Sharing &amp; Disclosure</a></li><li><a href="#p06"><span>06</span>Children, Youth &amp; Vulnerable Populations</a></li><li><a href="#p07"><span>07</span>Program Evaluation &amp; Impact Reporting</a></li><li><a href="#p08"><span>08</span>Cookies, Tracking &amp; Website Technology</a></li><li><a href="#p09"><span>09</span>Data Security</a></li><li><a href="#p10"><span>10</span>Data Retention</a></li><li><a href="#p11"><span>11</span>Your Privacy Choices &amp; Rights</a></li><li><a href="#p12"><span>12</span>Email Communications</a></li><li><a href="#p13"><span>13</span>External Links &amp; Independent Organizations</a></li><li><a href="#p14"><span>14</span>Organizational Independence</a></li><li><a href="#p15"><span>15</span>Changes To This Privacy Policy</a></li><li><a href="#p16"><span>16</span>Contact Us</a></li></ol></nav>
+    <div class="lid-policy-body"><section class="lid-policy-sec" id="p01"><div class="lid-policy-head"><span>01</span><h2>Who We Are</h2></div><p>Life in Darkness is a California nonprofit public benefit corporation recognized as a tax-exempt organization under Section 501(c)(3) of the Internal Revenue Code.</p><dl class="lid-policy-facts"><div><dt>Organization</dt><dd>Life in Darkness</dd></div><div><dt>EIN</dt><dd>33-1336378</dd></div><div><dt>Website</dt><dd>lifeindarkness.org</dd></div><div><dt>Email</dt><dd><a href="mailto:privacy@lifeindarkness.org">privacy@lifeindarkness.org</a></dd></div></dl><p>This policy applies to information collected through our public website, online forms, electronic communications and related charitable activities. Individual programs may provide additional privacy notices and participation agreements where appropriate.</p></section><section class="lid-policy-sec" id="p02"><div class="lid-policy-head"><span>02</span><h2>Information We Collect</h2></div><p>We collect information appropriate to the nature of your interaction with Life in Darkness.</p><h3>Contact &amp; Inquiry Information</h3><ul class="lid-policy-list"><li>First and last name</li><li>Email address and telephone number</li><li>Organization or agency name</li><li>Inquiry category and correspondence</li><li>Program or resource interests</li></ul><h3>Program Information</h3><p>When you express interest in an educational program, we may collect:</p><ul class="lid-policy-list"><li>General eligibility information</li><li>Participant age range</li><li>Parent, guardian or authorized representative information</li><li>Program interests and availability</li><li>General accessibility or accommodation requests</li></ul><p>Additional information necessary for approved program participation may be collected separately through appropriate intake procedures.</p><h3>Volunteer Information</h3><p>Volunteer applications may include:</p><ul class="lid-policy-list"><li>Contact information</li><li>General location and availability</li><li>Areas of interest</li><li>Professional experience and relevant qualifications</li><li>Educational background and skills</li><li>Application and screening-related information</li></ul><p>Background checks, fingerprint screening and other sensitive screening information are handled through separate authorized procedures.</p><h3>Donor &amp; Institutional Partner Information</h3><p>When applicable, we may collect information necessary to administer charitable contributions, sponsorships, grants and institutional relationships, including:</p><ul class="lid-policy-list"><li>Donor or organizational contact information</li><li>Contribution amounts and dates</li><li>Funding preferences and restrictions</li><li>Grant and partnership correspondence</li><li>Information necessary for acknowledgments and financial reporting</li></ul><p id="donor-information">Online contributions are processed through Zeffy, a third-party fundraising and payment service provider. When you give through Zeffy, your name, contact details, gift details and payment information are collected and processed by Zeffy under its own privacy policy and security practices. Life in Darkness receives the donor and gift information needed to acknowledge contributions, issue receipts and maintain financial records. Life in Darkness does not receive or store full card or bank account numbers.</p><h3>Newsletter &amp; Communications Information</h3><p>Individuals who subscribe to organizational updates may provide their name, email address and communication preferences.</p><h3>Technical Information</h3><p>Website hosting and security providers may automatically process limited technical information necessary to deliver, maintain and protect the website. This may include IP addresses, browser information, device characteristics, access dates and technical logs.</p></section><section class="lid-policy-sec" id="p03"><div class="lid-policy-head"><span>03</span><h2>How We Collect Information</h2></div><p>Information may be collected through:</p><ul class="lid-policy-list"><li>Website contact and inquiry forms</li><li>Program interest and participation forms</li><li>Volunteer applications</li><li>Newsletter subscriptions</li><li>Email and telephone communications</li><li>Institutional and community partnership inquiries</li><li>Authorized program administration and evaluation processes</li><li>Charitable contribution transactions, when available</li><li>Website hosting and security services</li></ul><p>Our website uses Netlify for hosting and form processing. Information submitted through website forms may be stored within authorized service platforms and transmitted to designated organizational email accounts.</p><p>We seek to limit information collection to what is reasonably necessary for the relevant activity.</p></section><section class="lid-policy-sec" id="p04"><div class="lid-policy-head"><span>04</span><h2>How We Use Information</h2></div><p>Life in Darkness uses personal information to support its charitable mission and organizational responsibilities.</p><p>Information may be used to:</p><ul class="lid-policy-list"><li>Respond to inquiries and requests for information</li><li>Provide appropriate program and community resource information</li><li>Coordinate program participation and eligibility</li><li>Process volunteer applications and screening</li><li>Communicate with participants and authorized representatives</li><li>Manage charitable contributions and donor acknowledgments</li><li>Coordinate community and institutional partnerships</li><li>Administer grant-funded activities</li><li>Evaluate educational programming and improve organizational services</li><li>Maintain appropriate organizational and financial records</li><li>Protect participant safety and organizational security</li><li>Comply with applicable legal, contractual and reporting obligations</li></ul><p>Information submitted for a specific purpose is not automatically used to enroll individuals in promotional communications.</p></section><section class="lid-policy-sec" id="p05"><div class="lid-policy-head"><span>05</span><h2>Information Sharing &amp; Disclosure</h2></div><p>Life in Darkness does not sell or rent personal information.</p><p>Information may be disclosed in limited circumstances to:</p><h3>Authorized Personnel</h3><p>Employees, authorized volunteers, contractors or organizational representatives who require access to perform their assigned responsibilities.</p><h3>Service Providers</h3><p>Technology, website hosting, email communications, payment processing (including Zeffy for online contributions), screening and administrative service providers that support authorized organizational operations.</p><h3>Program &amp; Community Partners</h3><p>Authorized organizations when information sharing is necessary for an agreed program activity, referral or service arrangement, subject to applicable consent, confidentiality and legal requirements.</p><h3>Legal &amp; Regulatory Authorities</h3><p>When disclosure is required by applicable law, valid legal process, safeguarding obligations, mandated reporting requirements or other lawful responsibilities.</p><h3>Grantmakers &amp; Institutional Funders</h3><p>Program participation and evaluation information may be reported in aggregate or appropriately de-identified form. Personally identifiable participant information is not routinely provided to funders.</p><p>Any additional disclosure must be supported by appropriate authorization or another applicable legal basis.</p></section><section class="lid-policy-sec" id="p06"><div class="lid-policy-head"><span>06</span><h2>Children, Youth &amp; Vulnerable Populations</h2></div><p>Life in Darkness recognizes its responsibility to protect the privacy and dignity of minors, foster youth and other vulnerable individuals.</p><p>Public website forms requesting youth program information are intended for parents, legal guardians or appropriately authorized adults.</p><p>We do not knowingly solicit personal information directly from children under the age of 13 through our public website.</p><p>Participation involving minors requires a separate intake and authorized consent process appropriate to the program and the individual's circumstances.</p><p>For children involved in foster care, kinship care or child welfare services, authorization requirements may vary according to legal custody, agency responsibilities and applicable law.</p><p>Please do not submit the following through public website forms:</p><ul class="lid-policy-list"><li>Identifying information about minors</li><li>Foster care or child welfare case records</li><li>Placement histories</li><li>Court or custody documents</li><li>Medical or mental health records</li><li>Social Security numbers</li><li>Government identification documents</li><li>Confidential family histories</li><li>Other sensitive personal information</li></ul><p>When sensitive information is necessary for an authorized organizational activity, appropriate collection procedures will be communicated separately.</p><p>If we become aware that personal information has been improperly submitted by or about a child, we will take appropriate steps to address the information in accordance with applicable requirements.</p></section><section class="lid-policy-sec" id="p07"><div class="lid-policy-head"><span>07</span><h2>Program Evaluation &amp; Impact Reporting</h2></div><p>Life in Darkness may collect educational evaluation information to assess program participation, demonstrated learning, participant experience and developmental objectives.</p><p>Depending on the program, evaluation information may include:</p><ul class="lid-policy-list"><li>Attendance and completion</li><li>Educational assessments</li><li>Structured learning activities</li><li>Demonstrated knowledge and skills</li><li>Participant feedback</li><li>Personal goal progression</li><li>Follow-up evaluation information</li></ul><p>Public impact reporting is intended to use aggregate or appropriately de-identified information.</p><p>We take particular care when reporting information involving minors, foster youth and small participant groups to reduce the risk of individual identification.</p><p>Participant photographs, testimonials and identifiable personal stories are subject to separate authorization requirements.</p></section><section class="lid-policy-sec" id="p08"><div class="lid-policy-head"><span>08</span><h2>Cookies, Tracking &amp; Website Technology</h2></div><p>Life in Darkness does not use personal information for targeted advertising.</p><p>Website hosting, security and functional services may use technical mechanisms necessary to maintain website functionality, prevent abuse and support secure communications.</p><p>External websites, embedded services and third-party tools may operate under their own privacy policies.</p><p>We encourage visitors to review the privacy practices of external services before submitting personal information.</p><p>Any material changes to our use of analytics, cookies or tracking technologies will be reflected in this policy.</p></section><section class="lid-policy-sec" id="p09"><div class="lid-policy-head"><span>09</span><h2>Data Security</h2></div><p>Life in Darkness seeks to implement reasonable administrative, technical and organizational safeguards appropriate to the information we maintain.</p><p>Our data protection approach includes:</p><ul class="lid-policy-list"><li>Restricting access to authorized individuals</li><li>Using appropriate account and access controls</li><li>Limiting unnecessary collection of sensitive information</li><li>Maintaining confidentiality expectations</li><li>Using appropriate service providers</li><li>Reviewing information handling practices</li><li>Addressing suspected unauthorized access or disclosure</li></ul><p>Although reasonable safeguards are important, no electronic transmission or storage system can guarantee absolute security.</p></section><section class="lid-policy-sec" id="p10"><div class="lid-policy-head"><span>10</span><h2>Data Retention</h2></div><p>Personal information is retained for periods reasonably necessary to fulfill the purpose for which it was collected, administer charitable activities and satisfy applicable organizational responsibilities.</p><p>Retention requirements may vary depending on the type of information, including:</p><ul class="lid-policy-list"><li>General inquiries and correspondence</li><li>Program participation and evaluation records</li><li>Volunteer and screening records</li><li>Donor and financial records</li><li>Grant and partnership documentation</li><li>Legal and safeguarding records</li></ul><p>Information may be retained when required for legal compliance, financial reporting, grant administration, dispute resolution, safeguarding or other legitimate organizational purposes.</p><p>When information is no longer required, it will be subject to appropriate deletion, secure disposal or de-identification procedures.</p></section><section class="lid-policy-sec" id="p11"><div class="lid-policy-head"><span>11</span><h2>Your Privacy Choices &amp; Rights</h2></div><p>You may contact Life in Darkness to request:</p><ul class="lid-policy-list"><li>Access to personal information you have provided</li><li>Correction of inaccurate or incomplete information</li><li>Deletion of eligible personal information</li><li>Withdrawal of consent where applicable</li><li>Changes to communication preferences</li><li>Information about our privacy practices</li></ul><p>Requests may require reasonable identity or authorization verification.</p><p>Certain records may need to be retained to comply with legal, financial, safeguarding, contractual or grant-related obligations.</p><p>To submit a privacy request, contact:</p><p class="lid-policy-strong"><a href="mailto:privacy@lifeindarkness.org">privacy@lifeindarkness.org</a></p></section><section class="lid-policy-sec" id="p12"><div class="lid-policy-head"><span>12</span><h2>Email Communications</h2></div><p>Life in Darkness may communicate with individuals regarding inquiries, program participation, volunteer activities, charitable contributions and organizational matters.</p><p>Individuals who subscribe to newsletters or organizational updates may unsubscribe using the instructions provided in those communications or by contacting us directly.</p><p>Unsubscribing from newsletters does not necessarily prevent essential communications related to an existing inquiry, program participation, charitable contribution or other authorized organizational activity.</p></section><section class="lid-policy-sec" id="p13"><div class="lid-policy-head"><span>13</span><h2>External Links &amp; Independent Organizations</h2></div><p>Our website may provide links to community organizations, public agencies, educational institutions, crisis resources and other external service providers.</p><p>These organizations operate independently and maintain their own privacy practices.</p><p>Life in Darkness is not responsible for the privacy policies, information collection practices or services of independent external websites.</p><p>A link to an external resource does not authorize that organization to receive your personal information from Life in Darkness.</p></section><section class="lid-policy-sec" id="p14"><div class="lid-policy-head"><span>14</span><h2>Organizational Independence</h2></div><p>Life in Darkness operates as an independent nonprofit organization.</p><p>Collaborations with curriculum developers, educational providers, public agencies and community organizations do not automatically authorize access to participant, donor, volunteer or other personal information.</p><p>Any information sharing associated with an organizational relationship must be limited to its authorized purpose and handled in accordance with appropriate confidentiality, contractual and legal requirements.</p><p>Additional information concerning organizational governance and related-party relationships is available on our <a href="accountability.html">Accountability &amp; Transparency</a> page.</p></section><section class="lid-policy-sec" id="p15"><div class="lid-policy-head"><span>15</span><h2>Changes To This Privacy Policy</h2></div><p>Life in Darkness may update this Privacy Policy to reflect changes in organizational practices, technology, programming or applicable legal requirements.</p><p>Updates will be published on this page with the applicable revision or effective date.</p><p>Material changes affecting how personal information is collected, used or disclosed will be communicated as appropriate.</p></section><section class="lid-policy-sec" id="p16"><div class="lid-policy-head"><span>16</span><h2>Contact Us</h2></div><p>For questions, concerns or requests regarding this Privacy Policy or the handling of your personal information, please contact:</p><div class="lid-policy-contact"><p class="lid-policy-org">Life in Darkness</p><dl><div><dt>Privacy Inquiries</dt><dd><a href="mailto:privacy@lifeindarkness.org">privacy@lifeindarkness.org</a></dd></div><div><dt>General Inquiries</dt><dd><a href="mailto:contact@lifeindarkness.org">contact@lifeindarkness.org</a></dd></div><div><dt>Telephone</dt><dd><a href="tel:888-543-3127">888-543-3127</a></dd></div><div><dt>Mailing Address</dt><dd>8605 Santa Monica Blvd #210581<br>West Hollywood, CA 90069</dd></div><div><dt>EIN</dt><dd>33-1336378</dd></div></dl></div><p>Life in Darkness is committed to protecting personal information, respecting individual dignity and maintaining responsible charitable stewardship.</p></section></div>
+  </div></section>
+  <section class="newsletter">
+    <h2>Stay Connected to the Light</h2>
+    <p>Field notes, program updates, and community stories, delivered with care.</p>
+    <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" class="newsletter-form"><input type="hidden" name="form-name" value="newsletter"><p hidden><label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <input type="email" name="email" placeholder="Your email address" aria-label="Email address" autocomplete="email" inputmode="email" required>
+      <button type="submit">Subscribe</button>
+      <label class="nl-consent"><input type="checkbox" name="privacy-consent" required><span>I agree to the <a href="privacy.html">privacy policy</a>.</span></label>
+      
+    <p style="font-size:.78rem;color:rgba(250,248,244,.8);line-height:1.6;margin-top:.85rem;">This form is not monitored for emergencies. A team member will respond within two business days.</p></form>
   </section>
 </main>
 <footer class="footer">
   <div class="footer-grid">
     <div class="footer-brand">
-      <div style="display: flex; align-items: center; gap: 0.35rem;">
-        <div class="nav-logo-icon" style="width: 24px; height: 36px;"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
-        <div class="nav-logo-text" style="font-size: 1.1rem;">Life in <span>Darkness</span></div>
-      </div>
-      <p>A 501(c)(3) nonprofit expanding access to emotional and cognitive capacity programs for the communities that need them most. Core frameworks developed by EQGenix Inc.</p>
+      <a href="index.html" class="footer-logo"><img src="assets/images/logo.png" width="259" height="737" alt="" class="nav-logo-img"><span class="nav-logo-text">Life in <span>Darkness</span></span></a>
+      <p>A 501(c)(3) nonprofit expanding access to education, personal development and community resources that strengthen individuals, families and underserved communities.</p>
+      <p class="footer-ein">EIN: 33-1336378</p>
+      <p class="footer-contact"><a href="tel:888-543-3127">888-543-3127</a><a href="mailto:contact@lifeindarkness.org">contact@lifeindarkness.org</a></p>
     </div>
-    <div class="footer-col">
-      <h4>Who We Build</h4>
-      <a href="respond.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Respond</a>
-      <a href="sovereign-shield.html" style="color:#8fb3d9;">Sovereign Shield™</a>
-      <a href="sovereign-station.html" style="margin-bottom:1.1rem;color:#8fb3d9;">Sovereign Station™</a>
-      <a href="rising.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Are Rising</a>
-      <a href="grit-to-genius.html" style="margin-bottom:1.1rem;color:#8fb3d9;">Grit to Genius™</a>
-      <a href="hold-the-line.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Hold the Line</a>
-      <a href="mission-ready-civilians.html" style="color:#8fb3d9;">Mission-Ready Civilian™</a>
-      <a href="sacred-deposits-workshops.html" style="color:#8fb3d9;">Sacred Deposits™</a>
-    </div>
-    <div class="footer-col">
-      <h4>Get Involved</h4>
-      <a href="partner.html">Partner</a>
-      <a href="funders.html">For Funders</a>
-      <a href="serve.html">Serve</a>
-      <a href="lounge.html">The Lounge</a>
-      <a href="resources.html">Resources</a>
-    </div>
-    <div class="footer-col">
-      <h4>Connect</h4>
-      <a href="help.html">Get Help Now</a>
-      <a href="about.html">Our Story</a>
-      <a href="news.html">News &amp; Media</a>
-      <a href="accountability.html">Accountability</a>
-      <a href="contact.html">Contact Us</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </div>
+    <details class="footer-col" open><summary><h4>Who We Serve</h4></summary><nav aria-label="Who We Serve"><a href="respond.html">Those Who Respond</a><a href="rising.html">Those Who Are Rising</a><a href="hold-the-line.html">Those Who Hold the Line</a><a href="programs.html">Explore All Programs</a><a href="help.html">Find Your Path</a></nav></details>
+    <details class="footer-col" open><summary><h4>Our Programs</h4></summary><nav aria-label="Our Programs"><a href="sovereign-shield.html">Sovereign Shield™</a><a href="sovereign-station.html">Sovereign Station™</a><a href="behind-both-badges.html">Behind Both Badges™</a><a href="grit-to-genius.html">Grit to Genius™</a><a href="foster-youth.html">Foster Youth Formation</a><a href="self-command.html">Self-Command Academy™</a><a href="vantage.html">VANTAGE™</a><a href="lost-boys-to-leaders.html">Lost Boys to Leaders</a><a href="sacred-deposits-workshops.html">Sacred Deposits™</a><a href="mission-ready-civilians.html">Mission-Ready Civilian™</a><a href="caregiver-formation.html">Resource &amp; Kinship Caregiver Formation</a></nav></details> <details class="footer-col" open><summary><h4>Our Focus</h4></summary><nav aria-label="Our Focus"><a href="rising.html">Youth Development &amp; Resiliency</a><a href="foster-youth.html">Foster Care &amp; Transitional Adulthood</a><a href="self-command.html">Emotional &amp; Behavioral Development</a><a href="hold-the-line.html">Family Strengthening &amp; Caregiver Education</a><a href="respond.html">First Responder Well-Being</a><a href="mission-ready-civilians.html">Veteran Transition &amp; Readiness</a></nav></details>
+    <details class="footer-col" open><summary><h4>Get Involved</h4></summary><nav aria-label="Get Involved"><a href="partner.html">Become a Partner</a><a href="funders.html">For Funders</a><a href="corporate-partners.html">Corporate Partnerships</a><a href="faith-communities.html">Faith Communities</a><a href="serve.html">Volunteer With Us</a><a href="give.html">Support Our Mission</a><a href="resources.html">Resources</a><a href="community-resources.html">Community Resources</a><a href="lounge.html">The Lounge</a></nav></details>
+    <details class="footer-col" open><summary><h4>Our Organization</h4></summary><nav aria-label="Our Organization"><a href="about.html">Our Story</a><a href="impact.html">Our Impact</a><a href="news.html">News &amp; Media</a><a href="accountability.html">Accountability &amp; Transparency</a><a href="contact.html">Contact Us</a></nav></details>
   </div>
   <div class="footer-bottom">
-    <p>&copy; 2026 Life in Darkness. All rights reserved. EIN: 33-1336378</p>
-    <div class="footer-powered">
-      Curriculum developed by <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a> &middot; Built, Not Downloaded.&trade;
-    </div>
+    <p>&copy; 2026 Life in Darkness. All rights reserved.</p>
+    <nav class="footer-legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="accessibility.html">Accessibility</a></nav>
+    <p>Life in Darkness is a registered 501(c)(3) nonprofit organization.</p>
   </div>
 </footer>
 <script src="assets/js/site-config.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lid-nav.js"></script>
 </body>
 </html>

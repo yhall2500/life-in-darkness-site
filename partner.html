@@ -19,164 +19,101 @@
   <title>Partner | Life in Darkness</title>
   <link rel="canonical" href="https://www.lifeindarkness.org/partner">
   <meta property="og:url" content="https://www.lifeindarkness.org/partner">
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-condensed-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/lid-industry.css">
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="crisis-bar" style="position:fixed;top:0;left:0;right:0;z-index:1001;display:flex;justify-content:center;align-items:center;gap:6px;padding:6px 24px;background:#EEF3E7;border-bottom:1px solid #DCE3D4;font-size:11px;color:#4A5844;">In crisis? Call or text <a href="tel:988" style="color:#33532E;font-weight:600;">988</a>.</div>
 <nav class="nav" id="mainNav">
   <a href="index.html" class="nav-logo">
-    <div class="nav-logo-icon"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
+    <div class="nav-logo-icon"><img src="assets/images/logo.png" width="259" height="737" alt="Life in Darkness" class="nav-logo-img"></div>
     <div class="nav-logo-text">Life in <span>Darkness</span></div>
   </a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="help.html">Find Your Path</a></li>
-    <li class="nav-drop">
-      <a href="programs.html" aria-haspopup="true" aria-expanded="false">Our Work <span class="nav-caret" aria-hidden="true">▾</span></a>
-      <div class="nav-drop-menu">
-        <div class="nav-drop-col">
-          <span class="nav-drop-label">Three Doors · Formation Pathways</span>
-          <a href="programs.html">All Programs<small>The full portfolio</small></a>
-          <a href="respond.html">Those Who Respond<small>Sovereign Shield™ · Sovereign Station™</small></a>
-          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Foster Youth · Self-Command</small></a>
-          <a href="hold-the-line.html">Those Who Hold the Line<small>Mission-Ready Civilian™ · Sacred Deposits™</small></a>
-          <span class="nav-drop-attr">Curriculum by EQGenix Inc. · Licensing subject to confirmation</span>
-        </div>
-      </div>
-    </li>
-    <li><a href="partner.html" class="active">Partner</a></li>
-    <li><a href="impact.html">Impact</a></li>
-    <li class="nav-drop">
-      <a href="resources.html" aria-haspopup="true" aria-expanded="false">Learn <span class="nav-caret" aria-hidden="true">▾</span></a>
-      <div class="nav-drop-menu">
-        <div class="nav-drop-col">
-          <a href="resources.html">Resources<small>The utility library</small></a>
-          <a href="lounge.html">The Lounge<small>Stay in the work</small></a>
-          <a href="funders.html">For Funders<small>Funding priorities &amp; due diligence</small></a>
-          <a href="accountability.html">Accountability<small>Governance &amp; disclosure</small></a>
-        </div>
-      </div>
-    </li>
-    <li><a href="about.html">About</a></li>
+  <ul class="nav-links" id="siteNavLinks">
+    <li class="nav-drop"><a href="programs.html" aria-haspopup="true" aria-expanded="false">Programs <span class="nav-caret" aria-hidden="true">▾</span></a><div class="nav-drop-menu ed-menu-wide"><div class="nav-drop-col"><span class="nav-drop-label">By need</span><a href="programs.html">All Programs</a><a href="foster-youth.html">Foster Youth</a><a href="self-command.html">Anger Management</a><a href="vantage.html">Transitional Adulthood</a><a href="caregiver-formation.html">Caregiver Education</a><a href="grit-to-genius.html">Youth Development</a></div><div class="nav-drop-col"><span class="nav-drop-label">Who we serve</span><a href="respond.html">First Responders</a><a href="rising.html">Youth &amp; Young Adults</a><a href="hold-the-line.html">Families &amp; Veterans</a><a href="lost-boys-to-leaders.html">Boys &amp; Young Men</a></div></div></li>
+    <li class="nav-drop"><a href="about.html" aria-haspopup="true" aria-expanded="false">About <span class="nav-caret" aria-hidden="true">▾</span></a><div class="nav-drop-menu"><div class="nav-drop-col"><a href="about.html">Our Story &amp; Mission</a><a href="impact.html">Impact &amp; Evaluation</a><a href="accountability.html">Accountability</a><a href="news.html">News &amp; Media</a></div></div></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="partner.html" aria-current="page">Partner</a></li>
+    <li><a href="funders.html">For Funders</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a href="help.html" class="ed-nav-support">Find Your Path</a></li>
   </ul>
-  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-controls="siteNavLinks" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
 </nav>
-<main id="main">
-  <section class="page-hero">
-    <div class="section-label">Partner</div>
-    <h1>Build the Infrastructure <em>With Us</em></h1>
-    <p>Cities, agencies, schools, foundations, veteran-serving organizations, faith communities. We are developing and expanding formation pathways. Partnership is how we assess fit and responsibly reach a population.</p>
+<main id="main" class="bp-page lid-g2g lid-partner">
+  <section class="bp-hero bp-wrap"><div class="bp-split">
+    <div><span class="bp-kicker">Community Partnerships</span><h1>Build stronger communities <span>with us.</span></h1><p class="lid-sub">Meaningful community development begins with collaboration.</p><p class="bp-intro">Life in Darkness welcomes partnerships with organizations, public agencies, educational institutions and philanthropic partners committed to expanding access to education, strengthening families, supporting underserved populations and creating opportunities for personal development.</p><p class="bp-intro">Together, we can reduce barriers to participation and bring meaningful developmental resources into the communities that need them.</p><div class="bp-actions"><a class="bp-button" href="#pathways">Explore Partnership Opportunities</a><a class="bp-button bp-button-secondary" href="contact.html?inquiry=partnership">Start a Conversation</a></div></div>
+    <div class="bp-frame bp-hero-photo"><img fetchpriority="high" src="assets/images/partner-1024.webp" srcset="assets/images/partner-640.webp 640w, assets/images/partner-1024.webp 1024w, assets/images/partner-1536.webp 1536w" sizes="(max-width: 860px) 100vw, 50vw" width="1536" height="1024" alt="Partners shaking hands with colleagues in an office" style="object-position:55% 40%"></div>
+  </div></section>
+
+  <section class="bp-section bp-wrap" id="pathways"><div class="bp-section-header"><span class="bp-kicker">01 · Partnership pathways</span></div>
+    <h2>Connecting our work with <span>the communities you serve.</span></h2>
+    <div class="bp-explorer-title"><span>Seven pathways · Select to explore</span><span>07 / Partners</span></div>
+    <div class="bp-explorer bp-frame" role="group" aria-label="Partnership pathways"><input type="radio" name="partner-path" id="partner-path-1" data-choice="1" checked><input type="radio" name="partner-path" id="partner-path-2" data-choice="2"><input type="radio" name="partner-path" id="partner-path-3" data-choice="3"><input type="radio" name="partner-path" id="partner-path-4" data-choice="4"><input type="radio" name="partner-path" id="partner-path-5" data-choice="5"><input type="radio" name="partner-path" id="partner-path-6" data-choice="6"><input type="radio" name="partner-path" id="partner-path-7" data-choice="7"><div class="bp-explorer-nav"><label for="partner-path-1" data-choice="1"><span>01</span><span>Public Safety Agencies</span><b aria-hidden="true">→</b></label><label for="partner-path-2" data-choice="2"><span>02</span><span>Schools &amp; Youth Organizations</span><b aria-hidden="true">→</b></label><label for="partner-path-3" data-choice="3"><span>03</span><span>Foster &amp; Kinship Care Organizations</span><b aria-hidden="true">→</b></label><label for="partner-path-4" data-choice="4"><span>04</span><span>Family &amp; Community Organizations</span><b aria-hidden="true">→</b></label><label for="partner-path-5" data-choice="5"><span>05</span><span>Veteran-Serving Organizations</span><b aria-hidden="true">→</b></label><label for="partner-path-6" data-choice="6"><span>06</span><span>Foundations, Grantmakers &amp; Sponsors</span><b aria-hidden="true">→</b></label><label for="partner-path-7" data-choice="7"><span>07</span><span>Faith &amp; Community Networks</span><b aria-hidden="true">→</b></label></div><div class="bp-explorer-panel" data-choice="1"><div class="bp-big" aria-hidden="true">01</div><div><h3>Public Safety Agencies</h3><p>Expand access to preventative wellness, emotional resilience and personal development education for law enforcement officers, firefighters and public safety personnel.</p></div></div><div class="bp-explorer-panel" data-choice="2"><div class="bp-big" aria-hidden="true">02</div><div><h3>Schools &amp; Youth Organizations</h3><p>Support positive youth development through emotional intelligence, resilience, leadership, independent thinking and behavioral development education.</p></div></div><div class="bp-explorer-panel" data-choice="3"><div class="bp-big" aria-hidden="true">03</div><div><h3>Foster &amp; Kinship Care Organizations</h3><p>Strengthen developmental opportunities for foster youth, transition-age youth, resource families and kinship caregivers.</p></div></div><div class="bp-explorer-panel" data-choice="4"><div class="bp-big" aria-hidden="true">04</div><div><h3>Family &amp; Community Organizations</h3><p>Expand access to relationship education, family strengthening, caregiver development and constructive conflict resolution.</p></div></div><div class="bp-explorer-panel" data-choice="5"><div class="bp-big" aria-hidden="true">05</div><div><h3>Veteran-Serving Organizations</h3><p>Support veterans through civilian transition education, professional readiness, personal development and community integration.</p></div></div><div class="bp-explorer-panel" data-choice="6"><div class="bp-big" aria-hidden="true">06</div><div><h3>Foundations, Grantmakers &amp; Sponsors</h3><p>Invest in charitable initiatives that expand educational access, address community needs and support meaningful, measurable developmental outcomes.</p></div></div><div class="bp-explorer-panel" data-choice="7"><div class="bp-big" aria-hidden="true">07</div><div><h3>Faith &amp; Community Networks</h3><p>Collaborate on accessible educational opportunities, family-strengthening initiatives and community outreach.</p></div></div></div>
   </section>
 
-  <section class="section section-warm">
-    <div class="container" style="max-width:900px;text-align:center;">
-      <div class="section-label">Partnership Pathways</div>
-      <h2 class="section-title">Pathways for Collaboration.</h2>
-      <div class="pillars-grid" style="margin-top:2.75rem;text-align:left;">
-        <div class="pillar-card"><h3>Public Safety</h3><p>Bring dual-badge formation — Sovereign Shield™ and Sovereign Station™ — to a law enforcement or fire agency.</p><a href="respond.html" class="pillar-link" style="margin-top:1rem;">Those Who Respond <span class="pillar-link-arrow">→</span></a></div>
-        <div class="pillar-card"><h3>Youth</h3><p>Bring a Grit to Genius™ cohort to a school or community — structured six-week cycles.</p><a href="rising.html" class="pillar-link" style="margin-top:1rem;">Those Who Are Rising <span class="pillar-link-arrow">→</span></a></div>
-        <div class="pillar-card"><h3>Foster &amp; Kinship Care</h3><p>Explore proposed foster-sensitive youth cohorts, transitional adulthood formation and caregiver education.</p><a href="foster-youth.html" class="pillar-link">Foster Youth Formation <span class="pillar-link-arrow">→</span></a></div><div class="pillar-card"><h3>Grantmakers &amp; Sponsors</h3><p>Discuss program development, sponsored access and pilot evaluation, subject to funding and readiness.</p><a href="funders.html" class="pillar-link">For Funders <span class="pillar-link-arrow">→</span></a></div><div class="pillar-card"><h3>Veterans</h3><p>Connect veterans to Mission-Ready Civilian™ and charitable transition formation alongside it.</p><a href="mission-ready-civilians.html" class="pillar-link" style="margin-top:1rem;">Mission-Ready Civilian™ <span class="pillar-link-arrow">→</span></a></div>
-        <div class="pillar-card"><h3>Marriages &amp; Families</h3><p>Host Sacred Deposits™ workshop cohorts for couples and households in your community or congregation.</p><a href="sacred-deposits-workshops.html" class="pillar-link" style="margin-top:1rem;">Sacred Deposits™ <span class="pillar-link-arrow">→</span></a></div>
-        </div>
-    </div>
+  <section class="bp-section bp-wrap" id="how-we-collaborate"><div class="bp-section-header"><span class="bp-kicker">02 · How we collaborate</span></div>
+    <h2>From shared purpose to <span>community impact.</span></h2>
+    <div class="bp-steps bp-frame"><article class="bp-step"><div class="bp-step-top"><strong>01</strong><small>→</small></div><h3>Connect</h3><p>Identify community needs, priority populations and opportunities for collaboration.</p></article><article class="bp-step"><div class="bp-step-top"><strong>02</strong><small>→</small></div><h3>Plan</h3><p>Establish program objectives, delivery structure, accessibility requirements, organizational responsibilities and funding opportunities.</p></article><article class="bp-step"><div class="bp-step-top"><strong>03</strong><small>→</small></div><h3>Deliver</h3><p>Coordinate educational programming, participant resources and appropriate safeguards through agreed partnership arrangements.</p></article><article class="bp-step"><div class="bp-step-top"><strong>04</strong><small></small></div><h3>Evaluate &amp; Strengthen</h3><p>Review participation, demonstrated learning and participant feedback to inform program improvement and continued collaboration.</p></article></div>
   </section>
 
-  <section class="section section-dark">
-    <div class="container" style="max-width:900px;text-align:center;">
-      <div class="section-label">How It Works</div>
-      <h2 class="section-title">Discovery to Continuity.</h2>
-      <div class="pillars-grid" style="margin-top:2.75rem;grid-template-columns:repeat(3,1fr);text-align:left;">
-        <div class="pillar-card"><h3>01 · Discovery</h3><p>A conversation about your population, your constraints, and whether the fit is real. No pitch deck.</p></div>
-        <div class="pillar-card"><h3>02 · Design</h3><p>Which program, which cohort structure, what the implementation asks of your organization — stated flatly before anything begins.</p></div>
-        <div class="pillar-card"><h3>03 · Deliver &amp; Measure</h3><p>Structured delivery with entry-to-exit measurement where the program supports it. Aggregate reporting — never an individual's results.</p></div>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:3rem;text-align:left;max-width:760px;margin-left:auto;margin-right:auto;background:#243421;padding:2rem;border:1px solid rgba(200,164,94,.25);">
-        <div>
-          <div style="font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--warm-gold,#c8a45e);margin-bottom:.75rem;">What LID Brings</div>
-          <p style="font-size:.9rem;line-height:1.8;color:#d4d0c8;margin:0;">Proposed program design, curriculum access subject to licensing, facilitator readiness requirements, evaluation planning and a charitable funding pathway.</p>
-        </div>
-        <div>
-          <div style="font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--warm-gold,#c8a45e);margin-bottom:.75rem;">What Partners Bring</div>
-          <p style="font-size:.9rem;line-height:1.8;color:#d4d0c8;margin:0;">The population, the venue, the institutional trust, and a named point of contact who can move a decision.</p>
-        </div>
-      </div>
+  <section class="bp-section bp-wrap" id="working-together"><div class="bp-section-header"><span class="bp-kicker">03 · Working together</span></div>
+    <h2>Shared resources. <span>Greater reach.</span></h2>
+    <div class="lid-two-panels">
+      <div class="lid-panel lid-panel-dark"><h3>Life in Darkness</h3><span class="lid-list-label">Our partnership model brings together:</span><ul class="lid-list"><li>Structured educational and developmental programming</li><li>Charitable access and funding coordination</li><li>Educational resources and facilitator preparation</li><li>Participant safeguarding and program standards</li><li>Evaluation and aggregate impact reporting</li></ul></div>
+      <div class="lid-panel"><h3>Community Partners</h3><span class="lid-list-label">Collaboration opportunities may include:</span><ul class="lid-list"><li>Community outreach and participant referrals</li><li>Educational and community learning spaces</li><li>Local knowledge and population-specific expertise</li><li>Institutional coordination and resource sharing</li><li>Financial and in-kind support</li><li>Long-term community engagement</li></ul></div>
     </div>
+    <p class="bp-note">Partnership responsibilities are established collaboratively according to the needs of each community and the scope of the initiative.</p>
   </section>
 
-  <section class="section section-warm">
-    <div class="container" style="max-width:640px;">
-      <div class="section-label" style="text-align:center;">Start the Conversation</div>
-      <h2 class="section-title" style="text-align:center;">Partner Inquiry</h2>
-      <p style="font-size:.8rem;color:var(--text-mid);line-height:1.6;margin:.75rem 0;">Please do not submit identifying information about children, placement or case records, medical information, or other sensitive personal details through this form.</p><form name="partner" method="POST" data-netlify="true" action="/thank-you.html" netlify-honeypot="bot-field" style="margin-top:2rem;">
-        <input type="hidden" name="form-name" value="partner">
-        <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
-        <div style="display:grid;gap:1.25rem;">
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;">
-            <div><label for="pt-name" style="display:block;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-mid);margin-bottom:.4rem;">Name</label><input id="pt-name" name="name" type="text" required style="width:100%;padding:.75rem 1rem;border:1px solid rgba(58,84,56,.3);background:#fff;font-family:inherit;font-size:.9rem;box-sizing:border-box;"></div>
-            <div><label for="pt-email" style="display:block;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-mid);margin-bottom:.4rem;">Email</label><input id="pt-email" name="email" type="email" required style="width:100%;padding:.75rem 1rem;border:1px solid rgba(58,84,56,.3);background:#fff;font-family:inherit;font-size:.9rem;box-sizing:border-box;"></div>
-          </div>
-          <div><label for="pt-org" style="display:block;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-mid);margin-bottom:.4rem;">Organization</label><input id="pt-org" name="organization" type="text" required style="width:100%;padding:.75rem 1rem;border:1px solid rgba(58,84,56,.3);background:#fff;font-family:inherit;font-size:.9rem;box-sizing:border-box;"></div>
-          <div><label for="pt-lane" style="display:block;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-mid);margin-bottom:.4rem;">Partnership Lane</label><select id="pt-lane" name="lane" required style="width:100%;padding:.75rem 1rem;border:1px solid rgba(58,84,56,.3);background:#fff;font-family:inherit;font-size:.9rem;box-sizing:border-box;"><option value="">Select one</option><option>Public safety agency</option><option>School / youth organization</option><option>Foster family agency / child welfare</option><option>Caregiver education provider</option><option>Transition-age youth services</option><option>Veteran-serving organization</option><option>Faith community</option><option>Foundation / funder</option><option>Corporate social impact</option><option>City / municipal</option><option>Other</option></select></div>
-          <div><label for="pt-msg" style="display:block;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-mid);margin-bottom:.4rem;">What are you exploring? <span style="font-weight:400;text-transform:none;letter-spacing:0;">(optional)</span></label><textarea id="pt-msg" name="message" rows="3" style="width:100%;padding:.75rem 1rem;border:1px solid rgba(58,84,56,.3);background:#fff;font-family:inherit;font-size:.9rem;box-sizing:border-box;resize:vertical;"></textarea></div>
-          <div style="display:flex;align-items:flex-start;gap:.5rem;"><input type="checkbox" name="consent" id="pt-consent" required style="margin-top:4px;width:auto;"><label for="pt-consent" style="font-size:.8rem;color:var(--text-mid);">I consent to Life in Darkness collecting this information. See our <a href="privacy.html" style="color:var(--lid-green);">Privacy Policy</a>.</label></div>
-          <button type="submit" class="btn-primary" style="border:none;cursor:pointer;width:100%;">Submit Inquiry</button>
-        </div>
-      <p style="font-size:.78rem;color:var(--text-dark, #3a382f);opacity:.85;line-height:1.6;margin-top:.85rem;">This form is not monitored for emergencies. A team member will respond within two business days.</p></form>
-    </div>
+  <section class="section lid-green" id="philanthropic-investment"><div class="container">
+    <div class="bp-split"><div><div class="section-label">04 · Philanthropic investment</div><h2>Expanding what <em>communities can access.</em></h2><p class="lid-copy" style="margin-top:20px">Charitable funding and institutional support can help expand participation, reduce financial barriers, provide educational materials, strengthen delivery capacity and support sustainable community programming.</p></div>
+    <div><span class="lid-list-label">Our funding priorities align with six core charitable focus areas:</span><ul class="lid-list"><li>Youth Development &amp; Resiliency</li><li>Foster Care &amp; Transitional Adulthood</li><li>Emotional &amp; Behavioral Development</li><li>Family Strengthening &amp; Caregiver Education</li><li>First Responder Well-Being</li><li>Veteran Transition &amp; Readiness</li></ul><div class="bp-actions"><a class="btn-primary" href="funders.html">Explore Funding Priorities</a><a class="btn-secondary" href="accountability.html">Accountability &amp; Transparency</a></div></div></div>
+  </div></section>
+
+  <section class="bp-section bp-wrap" id="work-together"><div class="bp-callout lid-connect">
+    <div><span class="bp-kicker">05 · Let's work together</span><h2>Greater access. Stronger communities. <span>Meaningful change.</span></h2></div>
+    <div><p>Whether you represent a public agency, nonprofit organization, school, foundation, business or community network, we welcome opportunities to collaborate in ways that strengthen the people and communities we serve.</p>
+    <div class="bp-actions"><a class="bp-button" href="contact.html?inquiry=partnership">Become a Partner</a><a class="bp-button bp-button-secondary" href="contact.html">Contact Us</a></div></div>
+  </div></section>
+  <section class="newsletter">
+    <h2>Stay Connected to the Light</h2>
+    <p>Field notes, program updates, and community stories, delivered with care.</p>
+    <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" class="newsletter-form"><input type="hidden" name="form-name" value="newsletter"><p hidden><label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <input type="email" name="email" placeholder="Your email address" aria-label="Email address" autocomplete="email" inputmode="email" required>
+      <button type="submit">Subscribe</button>
+      <label class="nl-consent"><input type="checkbox" name="privacy-consent" required><span>I agree to the <a href="privacy.html">privacy policy</a>.</span></label>
+      
+    <p style="font-size:.78rem;color:rgba(250,248,244,.8);line-height:1.6;margin-top:.85rem;">This form is not monitored for emergencies. A team member will respond within two business days.</p></form>
   </section>
 </main>
 <footer class="footer">
   <div class="footer-grid">
     <div class="footer-brand">
-      <div style="display: flex; align-items: center; gap: 0.35rem;">
-        <div class="nav-logo-icon" style="width: 24px; height: 36px;"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
-        <div class="nav-logo-text" style="font-size: 1.1rem;">Life in <span>Darkness</span></div>
-      </div>
-      <p>A 501(c)(3) nonprofit expanding access to emotional and cognitive capacity programs for the communities that need them most. Core frameworks developed by EQGenix Inc.</p>
+      <a href="index.html" class="footer-logo"><img src="assets/images/logo.png" width="259" height="737" alt="" class="nav-logo-img"><span class="nav-logo-text">Life in <span>Darkness</span></span></a>
+      <p>A 501(c)(3) nonprofit expanding access to education, personal development and community resources that strengthen individuals, families and underserved communities.</p>
+      <p class="footer-ein">EIN: 33-1336378</p>
+      <p class="footer-contact"><a href="tel:888-543-3127">888-543-3127</a><a href="mailto:contact@lifeindarkness.org">contact@lifeindarkness.org</a></p>
     </div>
-    <div class="footer-col">
-      <h4>Who We Build</h4>
-      <a href="respond.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Respond</a>
-      <a href="sovereign-shield.html" style="color:#8fb3d9;">Sovereign Shield™</a>
-      <a href="sovereign-station.html" style="margin-bottom:1.1rem;color:#8fb3d9;">Sovereign Station™</a>
-      <a href="rising.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Are Rising</a>
-      <a href="grit-to-genius.html" style="margin-bottom:1.1rem;color:#8fb3d9;">Grit to Genius™</a>
-      <a href="hold-the-line.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Hold the Line</a>
-      <a href="mission-ready-civilians.html" style="color:#8fb3d9;">Mission-Ready Civilian™</a>
-      <a href="sacred-deposits-workshops.html" style="color:#8fb3d9;">Sacred Deposits™</a>
-    </div>
-    <div class="footer-col">
-      <h4>Get Involved</h4>
-      <a href="partner.html">Partner</a>
-      <a href="funders.html">For Funders</a>
-      <a href="serve.html">Serve</a>
-      <a href="lounge.html">The Lounge</a>
-      <a href="resources.html">Resources</a>
-    </div>
-    <div class="footer-col">
-      <h4>Connect</h4>
-      <a href="help.html">Get Help Now</a>
-      <a href="about.html">Our Story</a>
-      <a href="news.html">News &amp; Media</a>
-      <a href="accountability.html">Accountability</a>
-      <a href="contact.html">Contact Us</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </div>
+    <details class="footer-col" open><summary><h4>Who We Serve</h4></summary><nav aria-label="Who We Serve"><a href="respond.html">Those Who Respond</a><a href="rising.html">Those Who Are Rising</a><a href="hold-the-line.html">Those Who Hold the Line</a><a href="programs.html">Explore All Programs</a><a href="help.html">Find Your Path</a></nav></details>
+    <details class="footer-col" open><summary><h4>Our Programs</h4></summary><nav aria-label="Our Programs"><a href="sovereign-shield.html">Sovereign Shield™</a><a href="sovereign-station.html">Sovereign Station™</a><a href="behind-both-badges.html">Behind Both Badges™</a><a href="grit-to-genius.html">Grit to Genius™</a><a href="foster-youth.html">Foster Youth Formation</a><a href="self-command.html">Self-Command Academy™</a><a href="vantage.html">VANTAGE™</a><a href="lost-boys-to-leaders.html">Lost Boys to Leaders</a><a href="sacred-deposits-workshops.html">Sacred Deposits™</a><a href="mission-ready-civilians.html">Mission-Ready Civilian™</a><a href="caregiver-formation.html">Resource &amp; Kinship Caregiver Formation</a></nav></details> <details class="footer-col" open><summary><h4>Our Focus</h4></summary><nav aria-label="Our Focus"><a href="rising.html">Youth Development &amp; Resiliency</a><a href="foster-youth.html">Foster Care &amp; Transitional Adulthood</a><a href="self-command.html">Emotional &amp; Behavioral Development</a><a href="hold-the-line.html">Family Strengthening &amp; Caregiver Education</a><a href="respond.html">First Responder Well-Being</a><a href="mission-ready-civilians.html">Veteran Transition &amp; Readiness</a></nav></details>
+    <details class="footer-col" open><summary><h4>Get Involved</h4></summary><nav aria-label="Get Involved"><a href="partner.html">Become a Partner</a><a href="funders.html">For Funders</a><a href="corporate-partners.html">Corporate Partnerships</a><a href="faith-communities.html">Faith Communities</a><a href="serve.html">Volunteer With Us</a><a href="give.html">Support Our Mission</a><a href="resources.html">Resources</a><a href="community-resources.html">Community Resources</a><a href="lounge.html">The Lounge</a></nav></details>
+    <details class="footer-col" open><summary><h4>Our Organization</h4></summary><nav aria-label="Our Organization"><a href="about.html">Our Story</a><a href="impact.html">Our Impact</a><a href="news.html">News &amp; Media</a><a href="accountability.html">Accountability &amp; Transparency</a><a href="contact.html">Contact Us</a></nav></details>
   </div>
   <div class="footer-bottom">
-    <p>&copy; 2026 Life in Darkness. All rights reserved. EIN: 33-1336378</p>
-    <div class="footer-powered">
-      Curriculum developed by <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a> &middot; Built, Not Downloaded.&trade;
-    </div>
+    <p>&copy; 2026 Life in Darkness. All rights reserved.</p>
+    <nav class="footer-legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="accessibility.html">Accessibility</a></nav>
+    <p>Life in Darkness is a registered 501(c)(3) nonprofit organization.</p>
   </div>
 </footer>
 
 <script src="assets/js/site-config.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lid-nav.js"></script>
 </body>
 </html>

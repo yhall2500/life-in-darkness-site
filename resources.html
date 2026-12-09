@@ -19,135 +19,95 @@
   <title>Resources | Life in Darkness</title>
   <link rel="canonical" href="https://www.lifeindarkness.org/resources">
   <meta property="og:url" content="https://www.lifeindarkness.org/resources">
-  <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-condensed-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/lid-industry.css">
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="crisis-bar" style="position:fixed;top:0;left:0;right:0;z-index:1001;display:flex;justify-content:center;align-items:center;gap:6px;padding:6px 24px;background:#EEF3E7;border-bottom:1px solid #DCE3D4;font-size:11px;color:#4A5844;">In crisis? Call or text <a href="tel:988" style="color:#33532E;font-weight:600;">988</a>.</div>
 <nav class="nav" id="mainNav">
   <a href="index.html" class="nav-logo">
-    <div class="nav-logo-icon"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
+    <div class="nav-logo-icon"><img src="assets/images/logo.png" width="259" height="737" alt="Life in Darkness" class="nav-logo-img"></div>
     <div class="nav-logo-text">Life in <span>Darkness</span></div>
   </a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="help.html">Find Your Path</a></li>
-    <li class="nav-drop">
-      <a href="programs.html" aria-haspopup="true" aria-expanded="false">Our Work <span class="nav-caret" aria-hidden="true">▾</span></a>
-      <div class="nav-drop-menu">
-        <div class="nav-drop-col">
-          <span class="nav-drop-label">Three Doors · Formation Pathways</span>
-          <a href="programs.html">All Programs<small>The full portfolio</small></a>
-          <a href="respond.html">Those Who Respond<small>Sovereign Shield™ · Sovereign Station™</small></a>
-          <a href="rising.html">Those Who Are Rising<small>Grit to Genius™ · Foster Youth · Self-Command</small></a>
-          <a href="hold-the-line.html">Those Who Hold the Line<small>Mission-Ready Civilian™ · Sacred Deposits™</small></a>
-          <span class="nav-drop-attr">Curriculum by EQGenix Inc. · Licensing subject to confirmation</span>
-        </div>
-      </div>
-    </li>
+  <ul class="nav-links" id="siteNavLinks">
+    <li class="nav-drop"><a href="programs.html" aria-haspopup="true" aria-expanded="false">Programs <span class="nav-caret" aria-hidden="true">▾</span></a><div class="nav-drop-menu ed-menu-wide"><div class="nav-drop-col"><span class="nav-drop-label">By need</span><a href="programs.html">All Programs</a><a href="foster-youth.html">Foster Youth</a><a href="self-command.html">Anger Management</a><a href="vantage.html">Transitional Adulthood</a><a href="caregiver-formation.html">Caregiver Education</a><a href="grit-to-genius.html">Youth Development</a></div><div class="nav-drop-col"><span class="nav-drop-label">Who we serve</span><a href="respond.html">First Responders</a><a href="rising.html">Youth &amp; Young Adults</a><a href="hold-the-line.html">Families &amp; Veterans</a><a href="lost-boys-to-leaders.html">Boys &amp; Young Men</a></div></div></li>
+    <li class="nav-drop"><a href="about.html" aria-haspopup="true" aria-expanded="false">About <span class="nav-caret" aria-hidden="true">▾</span></a><div class="nav-drop-menu"><div class="nav-drop-col"><a href="about.html">Our Story &amp; Mission</a><a href="impact.html">Impact &amp; Evaluation</a><a href="accountability.html">Accountability</a><a href="news.html">News &amp; Media</a></div></div></li>
+    <li><a href="resources.html" aria-current="page">Resources</a></li>
     <li><a href="partner.html">Partner</a></li>
-    <li><a href="impact.html">Impact</a></li>
-    <li class="nav-drop">
-      <a href="resources.html" aria-haspopup="true" aria-expanded="false">Learn <span class="nav-caret" aria-hidden="true">▾</span></a>
-      <div class="nav-drop-menu">
-        <div class="nav-drop-col">
-          <a href="resources.html" class="active">Resources<small>The utility library</small></a>
-          <a href="lounge.html">The Lounge<small>Stay in the work</small></a>
-          <a href="funders.html">For Funders<small>Funding priorities &amp; due diligence</small></a>
-          <a href="accountability.html">Accountability<small>Governance &amp; disclosure</small></a>
-        </div>
-      </div>
-    </li>
-    <li><a href="about.html">About</a></li>
+    <li><a href="funders.html">For Funders</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a href="help.html" class="ed-nav-support">Find Your Path</a></li>
   </ul>
-  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-controls="siteNavLinks" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
 </nav>
-<main id="main">
-  <section class="page-hero">
-    <div class="section-label">Resources</div>
-    <h1>The <em>Library</em></h1>
-    <p>The things people come here to find — program information, downloads, and organizational documents. We list only what exists.</p>
+<main id="main" class="bp-page lid-g2g lid-resources lid-news">
+  <section class="bp-hero bp-wrap lid-about-hero"><div class="bp-split">
+    <div><span class="bp-kicker">Resources &amp; Information</span><h1>The <span>Library.</span></h1><p class="lid-sub">Knowledge. Resources. Opportunities.</p></div>
+    <div class="lid-copy"><p>Explore educational resources, program information, community support services and organizational documents designed to help individuals, families and community partners connect with the work of Life in Darkness.</p></div>
+  </div>
+  <nav class="lid-jump" aria-label="On this page"><a href="#program-information">Program Information</a><a href="#community-resources">Community Resources</a><a href="#organizational-documents">Organizational Documents</a><a href="#lounge">The Lounge</a></nav></section>
+
+  <section class="bp-section bp-wrap" id="program-information"><div class="bp-section-header"><span class="bp-kicker">01 · Program information</span></div>
+    <h2>Find the resources that <span>fit your journey.</span></h2>
+    <div class="lid-lib"><div class="lid-lib-group"><div class="lid-lib-head"><span class="lid-area-num">01</span><h3>First Responder Well-Being</h3></div><div class="ed-group-list"><a href="sovereign-shield.html" class="ed-program-row"><div><h3>Sovereign Shield™</h3><p>Emotional resilience, occupational well-being and personal development for law enforcement personnel.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a><a href="sovereign-station.html" class="ed-program-row"><div><h3>Sovereign Station™</h3><p>Preventative wellness and developmental education for fire service personnel.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a><a href="behind-both-badges.html" class="ed-program-row"><div><h3>Behind Both Badges™</h3><p>Community awareness and support for first responders and their families.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a></div></div><div class="lid-lib-group"><div class="lid-lib-head"><span class="lid-area-num">02</span><h3>Youth Development &amp; Resiliency</h3></div><div class="ed-group-list"><a href="grit-to-genius.html" class="ed-program-row"><div><h3>Grit to Genius™</h3><p>Emotional intelligence, independent thinking, resilience and personal development for ages 12–17.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a><a href="lost-boys-to-leaders.html" class="ed-program-row"><div><h3>Lost Boys to Leaders</h3><p>Identity, character, emotional development and positive leadership for boys and young men.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a></div></div><div class="lid-lib-group"><div class="lid-lib-head"><span class="lid-area-num">03</span><h3>Foster Care &amp; Transitional Adulthood</h3></div><div class="ed-group-list"><a href="foster-youth.html" class="ed-program-row"><div><h3>Foster Youth Formation</h3><p>Developmental education supporting identity, belonging, resilience and continuity through change.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a><a href="vantage.html" class="ed-program-row"><div><h3>VANTAGE™</h3><p>Independent living readiness, self-advocacy and future development for young people ages 16–24 with foster care experience.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a></div></div><div class="lid-lib-group"><div class="lid-lib-head"><span class="lid-area-num">04</span><h3>Emotional &amp; Behavioral Development</h3></div><div class="ed-group-list"><a href="self-command.html" class="ed-program-row"><div><h3>Self-Command Academy™</h3><p>Anger management, emotional regulation, personal accountability and constructive conflict resolution education.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a></div></div><div class="lid-lib-group"><div class="lid-lib-head"><span class="lid-area-num">05</span><h3>Family Strengthening &amp; Caregiver Education</h3></div><div class="ed-group-list"><a href="sacred-deposits-workshops.html" class="ed-program-row"><div><h3>Sacred Deposits™</h3><p>Marriage and relationship education focused on communication, connection and family stability.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a><a href="caregiver-formation.html" class="ed-program-row"><div><h3>Resource &amp; Kinship Caregiver Formation</h3><p>Practical education and developmental resources for foster, resource and kinship caregivers.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a></div></div><div class="lid-lib-group"><div class="lid-lib-head"><span class="lid-area-num">06</span><h3>Veteran Transition &amp; Readiness</h3></div><div class="ed-group-list"><a href="mission-ready-civilians.html" class="ed-program-row"><div><h3>Mission-Ready Civilian™</h3><p>Personal development, civilian identity, emotional resilience and professional readiness education for veterans.</p></div><span class="ed-row-arrow" aria-hidden="true">→</span></a></div></div></div>
   </section>
 
-  <section class="section section-warm">
-    <div class="container" style="max-width:800px;">
-      <div class="section-label">Program Information</div>
-      <h2 class="section-title">Formation Pathways, Stated Flatly.</h2>
-      <div style="margin-top:2rem;border-top:2px solid var(--lid-green);">
-        <a href="sovereign-shield.html" style="display:block;padding:1rem 0;border-bottom:1px solid rgba(58,84,56,.15);text-decoration:none;color:inherit;"><strong>Sovereign Shield™</strong> <span style="color:var(--text-mid);font-size:.85rem;">— law enforcement formation: specification, privacy, boundaries</span></a>
-        <a href="sovereign-station.html" style="display:block;padding:1rem 0;border-bottom:1px solid rgba(58,84,56,.15);text-decoration:none;color:inherit;"><strong>Sovereign Station™</strong> <span style="color:var(--text-mid);font-size:.85rem;">— fire service formation: specification, privacy, boundaries</span></a>
-        <a href="grit-to-genius.html" style="display:block;padding:1rem 0;border-bottom:1px solid rgba(58,84,56,.15);text-decoration:none;color:inherit;"><strong>Grit to Genius™</strong> <span style="color:var(--text-mid);font-size:.85rem;">— youth formation: cohort structure, safeguarding, pre-registration</span></a>
-        <a href="mission-ready-civilians.html" style="display:block;padding:1rem 0;border-bottom:1px solid rgba(58,84,56,.15);text-decoration:none;color:inherit;"><strong>Mission-Ready Civilian™</strong> <span style="color:var(--text-mid);font-size:.85rem;">— veteran transition: VR&amp;E pathway, vendor structure, boundaries</span></a>
-        <a href="sacred-deposits-workshops.html" style="display:block;padding:1rem 0;border-bottom:1px solid rgba(58,84,56,.15);text-decoration:none;color:inherit;"><strong>Sacred Deposits™</strong> <span style="color:var(--text-mid);font-size:.85rem;">— marriage and family formation: the 5:1™ framework, workshop format</span></a>
-      </div>
-    </div>
+  <section class="section lid-green" id="community-resources"><div class="container">
+    <div class="bp-split"><div><div class="section-label">02 · Community resources</div><h2>Connecting you with <em>additional support.</em></h2><p class="lid-copy" style="margin-top:20px">Explore trusted organizations and public resources that provide specialized assistance to individuals and families.</p><a class="pillar-link" href="help.html">Explore Community Resources <span aria-hidden="true">→</span></a></div>
+    <div class="lid-audiences lid-comm"><div><strong>Youth &amp; Foster Care</strong><span>Child welfare resources, foster care assistance and independent living services.</span></div><div><strong>Family &amp; Caregiver Support</strong><span>Family resource centers, caregiver assistance and community services.</span></div><div><strong>Veteran Support</strong><span>Veteran benefits, transition assistance and employment resources.</span></div><div><strong>Mental Health &amp; Crisis Support</strong><span>Qualified mental health providers and crisis support services.</span></div><div><strong>Essential Community Resources</strong><span>Housing, food assistance, employment and other community-based services.</span></div></div></div>
+  </div></section>
+
+  <section class="bp-section bp-wrap" id="organizational-documents"><div class="bp-section-header"><span class="bp-kicker">03 · Organizational documents</span></div>
+    <div class="bp-split"><div><h2>Transparency &amp; <span>responsible stewardship.</span></h2><p class="lid-copy" style="margin-top:20px">Life in Darkness is committed to organizational transparency and responsible charitable governance.</p></div>
+    <div><p class="lid-copy">Foundations, grantmakers, public agencies and institutional partners may request applicable organizational documentation, including:</p><ul class="lid-list"><li>IRS 501(c)(3) determination letter</li><li>Articles of incorporation</li><li>Organizational bylaws</li><li>Governance and conflict-of-interest policies</li><li>Available financial statements and filings</li><li>Program descriptions and evaluation frameworks</li><li>Participant safeguarding policies</li></ul><div class="bp-actions"><a class="bp-button" href="accountability.html">Accountability &amp; Transparency</a><a class="bp-button bp-button-secondary" href="contact.html?inquiry=documents">Request Documents</a></div></div></div>
   </section>
 
-
-
-  <section class="section section-warm">
-    <div class="container" style="max-width:800px;">
-      <div class="section-label">Organizational Documents</div>
-      <h2 class="section-title">Due Diligence</h2>
-      <p style="font-size:.95rem;line-height:1.8;color:var(--text-mid);margin:1.5rem 0 0;">Identifiers, governance, and the related-party disclosure live on the <a href="accountability.html" style="color:var(--lid-green);">Accountability</a> page. For document requests — determination letter, bylaws, policies — use the <a href="contact.html" style="color:var(--lid-green);">contact page</a>; we respond to due-diligence inquiries directly.</p>
-      <div style="border-top:1px solid rgba(58,84,56,.15);margin-top:2.5rem;padding-top:2.5rem;text-align:center;">
-        <p style="color:var(--text-mid);margin:0 0 1.5rem;">Looking for ongoing reading, tools, and practices instead?</p>
-        <a href="lounge.html" class="btn-primary">Enter the Lounge</a>
-      </div>
-    </div>
+  <section class="bp-section bp-wrap" id="lounge"><div class="bp-callout lid-cta-compact">
+    <div><span class="bp-kicker">04 · The Lounge</span><h2>A space for <span>continued growth.</span></h2></div>
+    <div><p>Explore articles, educational insights and practical perspectives on emotional well-being, personal development, relationships, resilience and community connection.</p><div class="bp-actions"><a class="bp-button" href="lounge.html">Explore the Lounge →</a></div></div>
+  </div></section>
+    <section class="bp-section bp-wrap lid-dir-link"><div class="lid-integrity">
+    <div><span class="bp-kicker">Community Resource Directory</span><h2 style="margin-top:12px">Looking for <span>additional support?</span></h2></div>
+    <div><p>Find independent organizations in Riverside County, across California and nationwide that provide specialized assistance and essential services.</p><a class="bp-button" href="community-resources.html">Explore the Directory</a></div>
+  </div></section>
+  <section class="newsletter">
+    <h2>Stay Connected to the Light</h2>
+    <p>Field notes, program updates, and community stories, delivered with care.</p>
+    <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" class="newsletter-form"><input type="hidden" name="form-name" value="newsletter"><p hidden><label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <input type="email" name="email" placeholder="Your email address" aria-label="Email address" autocomplete="email" inputmode="email" required>
+      <button type="submit">Subscribe</button>
+      <label class="nl-consent"><input type="checkbox" name="privacy-consent" required><span>I agree to the <a href="privacy.html">privacy policy</a>.</span></label>
+      
+    <p style="font-size:.78rem;color:rgba(250,248,244,.8);line-height:1.6;margin-top:.85rem;">This form is not monitored for emergencies. A team member will respond within two business days.</p></form>
   </section>
 </main>
 <footer class="footer">
   <div class="footer-grid">
     <div class="footer-brand">
-      <div style="display: flex; align-items: center; gap: 0.35rem;">
-        <div class="nav-logo-icon" style="width: 24px; height: 36px;"><img src="assets/images/logo.png" alt="Life in Darkness" class="nav-logo-img"></div>
-        <div class="nav-logo-text" style="font-size: 1.1rem;">Life in <span>Darkness</span></div>
-      </div>
-      <p>A 501(c)(3) nonprofit expanding access to emotional and cognitive capacity programs for the communities that need them most. Core frameworks developed by EQGenix Inc.</p>
+      <a href="index.html" class="footer-logo"><img src="assets/images/logo.png" width="259" height="737" alt="" class="nav-logo-img"><span class="nav-logo-text">Life in <span>Darkness</span></span></a>
+      <p>A 501(c)(3) nonprofit expanding access to education, personal development and community resources that strengthen individuals, families and underserved communities.</p>
+      <p class="footer-ein">EIN: 33-1336378</p>
+      <p class="footer-contact"><a href="tel:888-543-3127">888-543-3127</a><a href="mailto:contact@lifeindarkness.org">contact@lifeindarkness.org</a></p>
     </div>
-    <div class="footer-col">
-      <h4>Who We Build</h4>
-      <a href="respond.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Respond</a>
-      <a href="sovereign-shield.html" style="color:#8fb3d9;">Sovereign Shield™</a>
-      <a href="sovereign-station.html" style="margin-bottom:1.1rem;color:#8fb3d9;">Sovereign Station™</a>
-      <a href="rising.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Are Rising</a>
-      <a href="grit-to-genius.html" style="margin-bottom:1.1rem;color:#8fb3d9;">Grit to Genius™</a>
-      <a href="hold-the-line.html" style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,.55);margin-bottom:.4rem;">Those Who Hold the Line</a>
-      <a href="mission-ready-civilians.html" style="color:#8fb3d9;">Mission-Ready Civilian™</a>
-      <a href="sacred-deposits-workshops.html" style="color:#8fb3d9;">Sacred Deposits™</a>
-    </div>
-    <div class="footer-col">
-      <h4>Get Involved</h4>
-      <a href="partner.html">Partner</a>
-      <a href="funders.html">For Funders</a>
-      <a href="serve.html">Serve</a>
-      <a href="lounge.html">The Lounge</a>
-      <a href="resources.html">Resources</a>
-    </div>
-    <div class="footer-col">
-      <h4>Connect</h4>
-      <a href="help.html">Get Help Now</a>
-      <a href="about.html">Our Story</a>
-      <a href="news.html">News &amp; Media</a>
-      <a href="accountability.html">Accountability</a>
-      <a href="contact.html">Contact Us</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </div>
+    <details class="footer-col" open><summary><h4>Who We Serve</h4></summary><nav aria-label="Who We Serve"><a href="respond.html">Those Who Respond</a><a href="rising.html">Those Who Are Rising</a><a href="hold-the-line.html">Those Who Hold the Line</a><a href="programs.html">Explore All Programs</a><a href="help.html">Find Your Path</a></nav></details>
+    <details class="footer-col" open><summary><h4>Our Programs</h4></summary><nav aria-label="Our Programs"><a href="sovereign-shield.html">Sovereign Shield™</a><a href="sovereign-station.html">Sovereign Station™</a><a href="behind-both-badges.html">Behind Both Badges™</a><a href="grit-to-genius.html">Grit to Genius™</a><a href="foster-youth.html">Foster Youth Formation</a><a href="self-command.html">Self-Command Academy™</a><a href="vantage.html">VANTAGE™</a><a href="lost-boys-to-leaders.html">Lost Boys to Leaders</a><a href="sacred-deposits-workshops.html">Sacred Deposits™</a><a href="mission-ready-civilians.html">Mission-Ready Civilian™</a><a href="caregiver-formation.html">Resource &amp; Kinship Caregiver Formation</a></nav></details> <details class="footer-col" open><summary><h4>Our Focus</h4></summary><nav aria-label="Our Focus"><a href="rising.html">Youth Development &amp; Resiliency</a><a href="foster-youth.html">Foster Care &amp; Transitional Adulthood</a><a href="self-command.html">Emotional &amp; Behavioral Development</a><a href="hold-the-line.html">Family Strengthening &amp; Caregiver Education</a><a href="respond.html">First Responder Well-Being</a><a href="mission-ready-civilians.html">Veteran Transition &amp; Readiness</a></nav></details>
+    <details class="footer-col" open><summary><h4>Get Involved</h4></summary><nav aria-label="Get Involved"><a href="partner.html">Become a Partner</a><a href="funders.html">For Funders</a><a href="corporate-partners.html">Corporate Partnerships</a><a href="faith-communities.html">Faith Communities</a><a href="serve.html">Volunteer With Us</a><a href="give.html">Support Our Mission</a><a href="resources.html">Resources</a><a href="community-resources.html">Community Resources</a><a href="lounge.html">The Lounge</a></nav></details>
+    <details class="footer-col" open><summary><h4>Our Organization</h4></summary><nav aria-label="Our Organization"><a href="about.html">Our Story</a><a href="impact.html">Our Impact</a><a href="news.html">News &amp; Media</a><a href="accountability.html">Accountability &amp; Transparency</a><a href="contact.html">Contact Us</a></nav></details>
   </div>
   <div class="footer-bottom">
-    <p>&copy; 2026 Life in Darkness. All rights reserved. EIN: 33-1336378</p>
-    <div class="footer-powered">
-      Curriculum developed by <a href="https://www.eqgenix.com" target="_blank" rel="noopener">EQGenix Inc.</a> &middot; Built, Not Downloaded.&trade;
-    </div>
+    <p>&copy; 2026 Life in Darkness. All rights reserved.</p>
+    <nav class="footer-legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="accessibility.html">Accessibility</a></nav>
+    <p>Life in Darkness is a registered 501(c)(3) nonprofit organization.</p>
   </div>
 </footer>
 
 <script src="assets/js/site-config.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lid-nav.js"></script>
 </body>
 </html>

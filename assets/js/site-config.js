@@ -5,6 +5,7 @@
 // ANALYTICS_ENABLED: permanent no-third-party-tracking architecture (VAWA-aligned).
 //   Must remain false; the site ships no analytics, pixels, or session replay.
 window.LID_CONFIG = {
-  SOLICITATION_ENABLED: false,
+  SOLICITATION_ENABLED: true,
+  DONATION_URL: "https://www.zeffy.com/en-US/donation-form/invest-in-people-transform-communities",
   ANALYTICS_ENABLED: false
 };
