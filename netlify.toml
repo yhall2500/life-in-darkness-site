@@ -120,6 +120,31 @@
   status = 301
 
 [[redirects]]
+  from = "/foster-youth"
+  to = "/foster-youth.html"
+  status = 200
+
+[[redirects]]
+  from = "/self-command"
+  to = "/self-command.html"
+  status = 200
+
+[[redirects]]
+  from = "/vantage"
+  to = "/vantage.html"
+  status = 200
+
+[[redirects]]
+  from = "/caregiver-formation"
+  to = "/caregiver-formation.html"
+  status = 200
+
+[[redirects]]
+  from = "/lost-boys-to-leaders"
+  to = "/lost-boys-to-leaders.html"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/404.html"
   status = 404
