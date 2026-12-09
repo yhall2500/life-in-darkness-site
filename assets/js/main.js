@@ -143,6 +143,15 @@
   var preview = !isProd && new URLSearchParams(location.search).get('giving-preview') === '1';
   var liveGiving = isProd && cfg.SOLICITATION_ENABLED === true &&
     typeof cfg.DONATION_URL === 'string' && /^https:\/\/www\.zeffy\.com\/en-US\/donation-form\/[a-z0-9-]+$/.test(cfg.DONATION_URL);
+  /* Header Give goes directly to the secure campaign when live giving is enabled.
+     Otherwise retain the informational page; never expose a payment link in preview. */
+  document.querySelectorAll('a.nav-give').forEach(function (a) {
+    if (!liveGiving) return;
+    a.href = cfg.DONATION_URL;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.setAttribute('aria-label', 'Give — secure Zeffy donation form (opens in a new tab)');
+  });
   document.querySelectorAll('[data-giving]').forEach(function (el) {
     if (!liveGiving && !preview) { el.remove(); return; }
     el.hidden = false;
