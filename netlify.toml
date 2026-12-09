@@ -243,6 +243,12 @@
   status = 200
 
 [[redirects]]
+  from = "/give-now"
+  to = "/.netlify/functions/give-now"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/404.html"
   status = 404
