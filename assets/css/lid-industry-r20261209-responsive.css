@@ -1343,3 +1343,17 @@ button.lid-donate-btn:disabled{opacity:.78;}
  .lid-home-pair .bp-button{max-width:100%;white-space:normal;text-align:center}
 }
 @media (max-width:360px){.lid-home-pair > .lid-home-pair-col,.lid-home-pair > .lid-home-pair-col + .lid-home-pair-col{padding-block:28px}}
+
+/* Sitewide charitable giving: visible footer CTA and contextual donation actions. */
+.footer .footer-give{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;max-width:100%;padding:12px 20px;margin:6px 0 16px;background:#c8a45e;border:1px solid #c8a45e;color:#1a2e1a!important;font:600 15px/1.2 var(--font-body);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.footer .footer-give:hover,.footer .footer-give:focus-visible{background:#e8d5a0;border-color:#e8d5a0;color:#1a2e1a!important}
+.footer-give svg,.lid-giving-cta svg{flex:none}
+.lid-giving-cta{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut) clamp(36px,5vw,64px)}
+.lid-giving-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;min-width:0;border-top:1px solid var(--line);padding-top:28px}
+.lid-giving-cta-copy{flex:1;min-width:0}
+.lid-giving-cta-copy h2{font-size:clamp(26px,3vw,38px);margin:0 0 8px;line-height:1.12}
+.lid-giving-cta-copy p{margin:0;max-width:66ch;line-height:1.6}
+.lid-giving-cta .bp-button{flex:none;max-width:100%;white-space:normal;text-align:center;background:#3a5438;color:#fff;border-color:#3a5438}
+.lid-giving-cta .bp-button:hover{background:#1a2e1a;color:#fff}
+@media(max-width:768px){.lid-giving-cta-inner{flex-direction:column;align-items:stretch;gap:16px}.lid-giving-cta .bp-button{width:100%}}
+@media(max-width:640px){.footer .footer-give{width:100%;margin-bottom:12px}}
