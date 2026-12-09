@@ -149,10 +149,6 @@
   to = "/funders.html"
   status = 200
 
-[[redirects]]
-  from = "/*"
-  to = "/404.html"
-  status = 404
 
 [[headers]]
   for = "/*"
@@ -197,3 +193,38 @@
     Referrer-Policy = "no-referrer"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+
+[[redirects]]
+  from = "/sovereign-shield"
+  to = "/sovereign-shield.html"
+  status = 200
+
+[[redirects]]
+  from = "/sovereign-station"
+  to = "/sovereign-station.html"
+  status = 200
+
+[[redirects]]
+  from = "/grit-to-genius"
+  to = "/grit-to-genius.html"
+  status = 200
+
+[[redirects]]
+  from = "/sacred-deposits-workshops"
+  to = "/sacred-deposits-workshops.html"
+  status = 200
+
+[[redirects]]
+  from = "/resources"
+  to = "/resources.html"
+  status = 200
+
+[[redirects]]
+  from = "/news"
+  to = "/news.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
