@@ -39,6 +39,37 @@ function buildConfirmation(form, subject, message) {
   return {html, text};
 }
 
+async function addNewsletterContact(email, submissionId) {
+  const apiKey = process.env.RESEND_AUDIENCE_API_KEY;
+  if (!apiKey) {
+    throw new Error('RESEND_AUDIENCE_API_KEY is required for newsletter audience sync');
+  }
+
+  const headers = { Authorization: `Bearer ${apiKey}` };
+  const existing = await fetch(`https://api.resend.com/contacts/${encodeURIComponent(email)}`, {
+    headers,
+    signal: AbortSignal.timeout(4000),
+  });
+  // Preserve existing subscription preferences, including opt-outs.
+  if (existing.ok) return;
+  if (existing.status !== 404) {
+    throw new Error(`Resend contact lookup failed (HTTP ${existing.status})`);
+  }
+
+  const created = await fetch('https://api.resend.com/contacts', {
+    method: 'POST',
+    headers: {
+      ...headers,
+      'Content-Type': 'application/json',
+      'Idempotency-Key': `lid-newsletter/${submissionId}`,
+    },
+    signal: AbortSignal.timeout(4000),
+    body: JSON.stringify({ email }),
+  });
+  if (created.ok || created.status === 409) return;
+  throw new Error(`Resend contact creation failed (HTTP ${created.status})`);
+}
+
 // Netlify invokes this reserved function for authenticated, verified Forms events.
 exports.handler = async (event) => {
   const { payload } = JSON.parse(event.body);
@@ -104,5 +135,8 @@ exports.handler = async (event) => {
     }),
   });
   if (!notification.ok) throw new Error('Resend rejected the LID internal notification (HTTP ' + notification.status + ')');
+  if (payload.form_name === 'newsletter') {
+    await addNewsletterContact(email.toLowerCase(), payload.id);
+  }
   return { statusCode: 204, body: '' };
 };
