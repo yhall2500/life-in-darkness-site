@@ -1,5 +1,5 @@
 const confirmations = new Map([
-  ['newsletter', ['Welcome to Life in Darkness', 'Thank you for signing up for Life in Darkness updates. We’re glad you’re here.']],
+  ['newsletter', ['Welcome to the Life in Darkness Community', 'Thank you for signing up for Life in Darkness updates. We’re glad you’re here.']],
   ['contact', ['We received your message', 'Thank you for contacting Life in Darkness. Your message has been received.']],
   ['find-your-path', ['We received your request', 'Thank you for reaching out to Life in Darkness. Your request has been received.']],
   ['volunteer', ['We received your volunteer inquiry', 'Thank you for your interest in volunteering with Life in Darkness. We received your inquiry.']],
@@ -13,11 +13,11 @@ const confirmations = new Map([
 
 
 const newsletterCopy = {
-  heading: 'Stay connected to the light.',
-  intro: 'Thank you for joining the Life in Darkness community. We believe that personal circumstances should never determine someone’s opportunity to build a stronger future.',
-  detail: 'We look forward to sharing educational insights, community stories, program announcements and meaningful ways to get involved.',
-  closing: 'We’re grateful to have you with us as we work toward stronger people, stronger families and stronger communities.',
-  button: 'Explore our mission',
+  heading: 'Together, we can bring light into darkness.',
+  intro: 'We’re so grateful you’re here. At Life in Darkness, we believe that everyone deserves the opportunity to build a stronger future, regardless of their circumstances.',
+  detail: 'By joining our community, you are becoming part of a shared commitment to strengthening individuals, supporting families and building more resilient communities. Through our updates, you’ll discover meaningful stories, educational resources, upcoming initiatives and opportunities to make a difference in the lives of others.',
+  closing: 'Thank you for being part of this mission. Together, we can create lasting change, one life at a time.',
+  button: 'Explore Our Mission',
   url: 'https://lifeindarkness.org/'
 };
 function escapeHtml(value) {
