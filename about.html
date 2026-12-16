@@ -19,6 +19,70 @@
   <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-condensed-600-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/lid-industry-r20261209-responsive.css">
+  <style>
+    /* About page: align the story columns and establish a clear type hierarchy. */
+    .lid-about .lid-about-hero {
+      padding-block: clamp(36px, 4.5vw, 64px) !important;
+    }
+    .lid-about .lid-about-hero .bp-split {
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      align-items: start !important;
+      gap: clamp(28px, 4vw, 56px);
+    }
+    .lid-about .lid-about-hero .bp-kicker {
+      margin-bottom: 12px;
+    }
+    .lid-about .lid-about-hero .bp-split h1 {
+      font-size: clamp(38px, 4vw, 60px);
+      line-height: 1.04;
+      margin: 0 0 18px;
+      text-wrap: initial;
+    }
+    .lid-about .lid-about-hero h1 span {
+      display: block;
+    }
+    .lid-about .lid-about-hero .lid-sub {
+      font-size: clamp(19px, 1.75vw, 24px);
+      line-height: 1.25;
+      max-width: 32ch;
+      margin: 0;
+    }
+    .lid-about .lid-about-hero .lid-copy {
+      font-size: clamp(16px, 1.35vw, 18px);
+      line-height: 1.55;
+      max-width: none;
+    }
+    .lid-about .lid-about-hero .lid-copy p {
+      max-width: none;
+      margin: 0 0 1em;
+    }
+    .lid-about .lid-about-hero .lid-copy p:last-child {
+      margin-bottom: 0;
+    }
+    @media (max-width: 860px) {
+      .lid-about .lid-about-hero .bp-split {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 24px !important;
+      }
+      .lid-about .lid-about-hero .bp-split h1 {
+        font-size: clamp(34px, 7vw, 52px);
+      }
+      .lid-about .lid-about-hero .lid-copy {
+        max-width: 66ch;
+      }
+    }
+    @media (max-width: 600px) {
+      .lid-about .lid-about-hero {
+        padding-block: 32px !important;
+      }
+      .lid-about .lid-about-hero .bp-split h1 {
+        font-size: clamp(30px, 8.6vw, 44px) !important;
+      }
+      .lid-about .lid-about-hero .lid-sub {
+        font-size: 18px !important;
+      }
+    }
+  </style>
 
   <link rel="icon" type="image/png" sizes="64x64" href="/lid-icon-v20261209-64.png">
 </head>
